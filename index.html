@@ -1,0 +1,1379 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Quadros de Correspondência Orixá–Santo</title>
+<meta name="description" content="Levantamento bibliográfico e tabelas transcritas de correspondência entre orixás, voduns, inquices, orichas e santos católicos. Pesquisa de Bruno R. Véras.">
+<meta name="author" content="Bruno R. Véras">
+<meta property="og:title" content="Quadros de Correspondência Orixá–Santo">
+<meta property="og:description" content="Obras, tabelas transcritas e consulta cruzada das correspondências entre orixás e santos católicos.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2326368f'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='bold' font-size='18' text-anchor='middle' fill='white'%3EQ%3C/text%3E%3C/svg%3E">
+<style>:root{color-scheme:light}body{margin:0;padding:0}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..650;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Fichário de biblioteca: trilho lateral com o índice, fichas numeradas por seção, carimbos de verificação. */
+:root {
+  --paper: #eceef3;
+  --sheet: #fbfbfd;
+  --ink: #151a2d;
+  --muted: #565e78;
+  --rule: #cdd2dd;
+  --anil: #26368f;
+  --anil-soft: #dde2f5;
+  --on-anil: #ffffff;
+  --ocre: #9a6a0a;
+  --ocre-soft: #f2e4c4;
+  --nao: #7c8297;
+  --mark: #f6e7b8;
+  --display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --text: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --rail: 15.5rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1120; --sheet: #151a2c; --ink: #e6e8f1; --muted: #9aa1ba; --rule: #2a3049;
+    --anil: #a3b0ff; --anil-soft: #222a55; --on-anil: #0e1120; --ocre: #e2ac45; --ocre-soft: #3a2c10;
+    --nao: #7b819c; --mark: #4a3c12; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0e1120; --sheet: #151a2c; --ink: #e6e8f1; --muted: #9aa1ba; --rule: #2a3049;
+  --anil: #a3b0ff; --anil-soft: #222a55; --on-anil: #0e1120; --ocre: #e2ac45; --ocre-soft: #3a2c10;
+  --nao: #7b819c; --mark: #4a3c12; color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.0625rem; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--anil); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--ocre); outline-offset: 2px; border-radius: 2px; }
+button { font: inherit; color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-stretch: 78%; text-wrap: balance; line-height: 1.05; margin: 0; }
+p { margin: 0; }
+.mono { font-family: var(--mono); font-size: 0.8125rem; letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
+.label { font-family: var(--display); font-stretch: 90%; font-weight: 600; font-size: 0.75rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+
+/* ---------- shell ---------- */
+.shell { display: grid; grid-template-columns: var(--rail) minmax(0, 1fr); min-height: 100vh; }
+.rail {
+  position: sticky; top: env(safe-area-inset-top, 0px); align-self: start; height: 100vh;
+  border-right: 1px solid var(--rule); background: var(--sheet);
+  padding-block: 1.75rem 1.25rem; padding-left: max(1.25rem, env(safe-area-inset-left, 0px)); padding-right: 1.25rem;
+  display: flex; flex-direction: column; gap: 2rem; overflow-y: auto;
+}
+.brand { display: grid; gap: 0.35rem; text-decoration: none; color: var(--ink); }
+.brand b { font-family: var(--display); font-stretch: 66%; font-weight: 800; font-size: 1.7rem; line-height: 0.92; letter-spacing: -0.005em; text-transform: uppercase; }
+.brand span { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); }
+.nav { display: grid; gap: 0.1rem; }
+.nav a {
+  display: grid; grid-template-columns: 2.2rem 1fr; align-items: baseline; gap: 0.25rem;
+  padding: 0.42rem 0.5rem; border-radius: 3px; text-decoration: none; color: var(--ink);
+  font-family: var(--display); font-stretch: 85%; font-weight: 560; font-size: 1.02rem;
+}
+.nav a .mono { color: var(--muted); font-size: 0.72rem; }
+.nav a:hover { background: var(--anil-soft); }
+.nav a[aria-current="page"] { background: var(--anil); color: var(--on-anil); }
+.nav a[aria-current="page"] .mono { color: var(--on-anil); opacity: 0.8; }
+.rail-foot { margin-top: auto; display: grid; gap: 0.3rem; font-size: 0.8rem; color: var(--muted); }
+
+main { min-width: 0; padding-block: 2.5rem 4rem; padding-left: max(16px, 3vw, env(safe-area-inset-left, 0px)); padding-right: max(16px, 3vw, env(safe-area-inset-right, 0px)); }
+.page { max-width: 68rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+.page > * { min-width: 0; }
+.page[hidden] { display: none !important; }
+.page-head { display: grid; gap: 0.75rem; padding-bottom: 1.25rem; border-bottom: 2px solid var(--ink); }
+.page-head h1 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 760; }
+.page-head p { max-width: 62ch; color: var(--muted); }
+.prose { max-width: 66ch; display: grid; gap: 1rem; }
+.prose h2 { font-size: 1.55rem; font-weight: 700; margin-top: 1rem; }
+.prose ul, .prose ol { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; }
+
+/* ---------- stamps ---------- */
+.stamp {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 4.2rem; padding: 0.2rem 0.5rem;
+  font-family: var(--display); font-stretch: 80%; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase;
+  border: 2px solid currentColor; border-radius: 2px; white-space: nowrap; line-height: 1.2;
+}
+.stamp.sim { background: var(--anil); color: var(--on-anil); border-color: var(--anil); }
+.stamp.parcial { background: linear-gradient(90deg, var(--ocre-soft) 50%, transparent 50%); color: var(--ocre); }
+.stamp.nao { color: var(--nao); }
+.stamp.inf { border-style: dashed; }
+.stamp.sim.inf { background: var(--anil-soft); color: var(--anil); border-color: var(--anil); }
+.legend { display: flex; flex-wrap: wrap; gap: 0.6rem 1.25rem; align-items: center; font-size: 0.9rem; color: var(--muted); }
+.legend div { display: flex; gap: 0.5rem; align-items: center; }
+
+/* ---------- home ---------- */
+.hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.6rem); font-weight: 780; font-stretch: 70%; letter-spacing: -0.01em; }
+.hero h1 em { font-style: normal; color: var(--anil); }
+.hero-copy { display: grid; gap: 1.25rem; }
+.hero-copy p { max-width: 54ch; font-size: 1.12rem; }
+.figures { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
+.figures b { color: var(--ink); font-weight: 500; }
+.varia { background: var(--sheet); border: 1px solid var(--rule); border-top: 6px solid var(--anil); padding: 1.1rem 1.2rem 1.2rem; display: grid; gap: 0.8rem; }
+.varia h2 { font-size: 2.6rem; font-stretch: 66%; font-weight: 800; text-transform: uppercase; letter-spacing: 0.01em; }
+.varia ol { list-style: none; margin: 0; padding: 0; display: grid; }
+.varia li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 0.75rem; padding: 0.5rem 0; border-top: 1px solid var(--rule); }
+.varia .where { font-family: var(--display); font-stretch: 85%; font-weight: 600; font-size: 0.95rem; }
+.varia .where small { display: block; font-family: var(--mono); font-weight: 400; font-size: 0.72rem; color: var(--muted); }
+.varia .saint { font-size: 0.98rem; }
+.routes { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); border-top: 1px solid var(--rule); }
+.routes a { display: grid; gap: 0.3rem; padding: 1rem 1rem 1.1rem 0; border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--ink); }
+.routes a:hover h3 { color: var(--anil); }
+.routes h3 { font-size: 1.35rem; font-weight: 700; display: flex; gap: 0.6rem; align-items: baseline; }
+.routes h3 .mono { color: var(--muted); font-weight: 400; }
+.routes p { color: var(--muted); font-size: 0.95rem; max-width: 40ch; }
+.changes { display: grid; gap: 0.6rem; max-width: 70ch; }
+.changes h2 { font-size: 1.5rem; }
+.changes ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+
+/* ---------- filters ---------- */
+.tools { display: grid; gap: 1rem; background: var(--sheet); border: 1px solid var(--rule); padding: 1rem; }
+.toolrow { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: end; }
+.field { display: grid; gap: 0.3rem; flex: 1 1 14rem; min-width: 0; }
+.field.small { flex: 0 1 12rem; }
+input[type="search"], select {
+  width: 100%; font: inherit; font-size: 1rem; padding: 0.55rem 0.65rem; border: 1px solid var(--rule); border-radius: 2px;
+  background: var(--paper); color: var(--ink);
+}
+input[type="search"]:focus, select:focus { outline: 2px solid var(--anil); outline-offset: 0; }
+details.filters > summary { cursor: pointer; font-family: var(--display); font-stretch: 85%; font-weight: 650; font-size: 1rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+details.filters > summary::-webkit-details-marker { display: none; }
+details.filters > summary::after { content: "+"; font-family: var(--mono); }
+details.filters[open] > summary::after { content: "−"; }
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem 1.5rem; margin-top: 0.9rem; }
+.group { display: grid; gap: 0.4rem; align-content: start; min-width: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chip {
+  border: 1px solid var(--rule); background: transparent; border-radius: 2px; padding: 0.22rem 0.5rem; cursor: pointer;
+  font-family: var(--display); font-stretch: 88%; font-size: 0.86rem; display: inline-flex; gap: 0.35rem; align-items: baseline;
+}
+.chip .n { font-family: var(--mono); font-size: 0.7rem; color: var(--muted); }
+.chip:hover { border-color: var(--anil); }
+.chip[aria-pressed="true"] { background: var(--anil); border-color: var(--anil); color: var(--on-anil); }
+.chip[aria-pressed="true"] .n { color: var(--on-anil); opacity: 0.8; }
+.chip:disabled { opacity: 0.4; cursor: default; }
+.status { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; align-items: center; font-family: var(--mono); font-size: 0.82rem; color: var(--muted); }
+.linkbtn { border: 0; background: none; padding: 0; color: var(--anil); cursor: pointer; text-decoration: underline; text-underline-offset: 0.18em; font-family: var(--mono); font-size: 0.82rem; }
+
+/* ---------- fichas ---------- */
+.fichas { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.ficha { background: var(--sheet); border: 1px solid var(--rule); display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); }
+.ficha-side { border-right: 1px dashed var(--rule); padding: 0.9rem 0.75rem; display: grid; gap: 0.6rem; align-content: start; justify-items: start; }
+.ficha-side .code { font-family: var(--mono); font-size: 0.85rem; font-weight: 500; }
+.ficha-main { padding: 0.9rem 1rem 1rem; display: grid; gap: 0.45rem; min-width: 0; }
+.ficha .who { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+.ficha h3 { font-family: var(--text); font-weight: 600; font-size: 1.12rem; line-height: 1.3; font-stretch: normal; }
+.ficha .kind { font-size: 0.95rem; color: var(--muted); }
+.tags { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.tag { font-family: var(--display); font-stretch: 88%; font-size: 0.78rem; padding: 0.08rem 0.4rem; border-radius: 2px; background: var(--paper); border: 1px solid var(--rule); color: var(--muted); }
+.tag.lang { border-color: var(--ocre); color: var(--ocre); }
+.toggle { justify-self: start; margin-top: 0.2rem; border: 1px solid var(--ink); background: transparent; padding: 0.3rem 0.65rem; cursor: pointer; border-radius: 2px; font-family: var(--display); font-stretch: 88%; font-weight: 600; font-size: 0.88rem; }
+.toggle:hover { background: var(--ink); color: var(--paper); }
+.more { display: grid; gap: 0.85rem; padding-top: 0.75rem; margin-top: 0.25rem; border-top: 1px solid var(--rule); }
+.more dl { margin: 0; display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.45rem 1rem; }
+.more dt { font-family: var(--display); font-stretch: 88%; font-weight: 600; font-size: 0.85rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; padding-top: 0.15rem; }
+.more dd { margin: 0; min-width: 0; }
+.ref { font-size: 0.95rem; overflow-wrap: anywhere; }
+.copy { border: 1px solid var(--rule); background: var(--paper); border-radius: 2px; padding: 0.2rem 0.55rem; cursor: pointer; font-family: var(--mono); font-size: 0.75rem; margin-top: 0.35rem; }
+.copy:hover { border-color: var(--anil); }
+.empty { padding: 2rem 1rem; text-align: center; color: var(--muted); border: 1px dashed var(--rule); }
+mark { background: var(--mark); color: inherit; padding: 0 0.05em; }
+
+/* ---------- tables ---------- */
+.tlist { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
+.tlist li { border-bottom: 1px solid var(--rule); }
+.tlist a { display: grid; grid-template-columns: 3.6rem minmax(0, 1fr) auto; gap: 0.5rem 1rem; align-items: center; padding: 0.85rem 0.25rem; text-decoration: none; color: var(--ink); }
+.tlist a:hover { background: var(--sheet); }
+.tlist .t-title { font-family: var(--display); font-stretch: 85%; font-weight: 650; font-size: 1.12rem; line-height: 1.2; }
+.tlist .t-src { font-size: 0.92rem; color: var(--muted); }
+.tlist .t-meta { display: grid; justify-items: end; gap: 0.3rem; }
+.detail-head { display: grid; gap: 0.8rem; }
+.back { font-family: var(--mono); font-size: 0.82rem; }
+.meta { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.75rem 1.5rem; padding: 0.9rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.meta div { display: grid; gap: 0.2rem; min-width: 0; }
+.meta dd { margin: 0; }
+.note { border-left: 3px solid var(--ocre); padding: 0.3rem 0 0.3rem 0.9rem; max-width: 70ch; font-size: 0.98rem; }
+.scroller { overflow-x: auto; border: 1px solid var(--rule); background: var(--sheet); }
+table.data { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+table.data th { position: sticky; top: 0; background: var(--ink); color: var(--paper); text-align: left; font-family: var(--display); font-stretch: 85%; font-weight: 650; font-size: 0.88rem; padding: 0.55rem 0.7rem; vertical-align: bottom; }
+table.data td { padding: 0.5rem 0.7rem; border-top: 1px solid var(--rule); vertical-align: top; white-space: pre-line; min-width: 8rem; }
+table.data td:first-child { font-weight: 600; }
+table.data tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--paper) 55%, var(--sheet)); }
+.caption { font-family: var(--display); font-stretch: 85%; font-weight: 650; font-size: 1.1rem; margin-bottom: 0.5rem; }
+
+/* ---------- compare ---------- */
+.orixas { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.orixas .chip { font-size: 0.98rem; padding: 0.35rem 0.7rem; }
+.cmp-head { display: grid; gap: 0.6rem; }
+.cmp-head h2 { font-size: clamp(2.6rem, 6vw, 4rem); font-stretch: 66%; font-weight: 800; text-transform: uppercase; }
+.cmp-head p { color: var(--muted); max-width: 70ch; }
+.base-dot { display: inline-block; width: 0.6rem; height: 0.6rem; border: 2px solid var(--anil); border-radius: 50%; margin-right: 0.35rem; vertical-align: 0.05em; }
+.base-dot.direta { background: var(--anil); }
+.base-dot.secundaria, .base-dot.usuario { border-style: dashed; }
+
+/* ---------- timeline ---------- */
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; border-left: 2px solid var(--ink); }
+.timeline li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1rem; padding: 0.9rem 0 0.9rem 1rem; position: relative; border-bottom: 1px solid var(--rule); }
+.timeline li::before { content: ""; position: absolute; left: -0.45rem; top: 1.25rem; width: 0.8rem; height: 0.8rem; background: var(--paper); border: 2px solid var(--anil); border-radius: 50%; }
+.timeline li.lido::before { background: var(--anil); }
+.timeline .yr { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: 1.6rem; line-height: 1; }
+.timeline .ev { display: grid; gap: 0.3rem; max-width: 64ch; }
+.timeline .ev small { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
+
+/* ---------- glossary ---------- */
+.gloss { display: grid; gap: 2rem; }
+.gloss section { display: grid; gap: 0.25rem; }
+.gloss h2 { font-size: 1.6rem; padding-bottom: 0.4rem; border-bottom: 2px solid var(--ink); margin-bottom: 0.3rem; }
+.gloss dl { margin: 0; display: grid; }
+.gloss .term { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0.4rem 1.5rem; padding: 0.75rem 0; border-bottom: 1px solid var(--rule); }
+.gloss dt { font-family: var(--display); font-stretch: 85%; font-weight: 680; font-size: 1.1rem; }
+.gloss dd { margin: 0; max-width: 64ch; }
+
+.foot { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: 0.78rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; max-width: 68rem; }
+
+/* ---------- consulta ---------- */
+.seg { display: inline-flex; border: 1px solid var(--ink); border-radius: 2px; overflow: hidden; align-self: start; }
+.seg button { border: 0; background: transparent; padding: 0.5rem 0.85rem; cursor: pointer; font-family: var(--display); font-stretch: 88%; font-weight: 600; font-size: 0.92rem; }
+.seg button + button { border-left: 1px solid var(--ink); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.years { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 0.75rem 1.75rem; align-items: end; padding-top: 0.9rem; border-top: 1px solid var(--rule); }
+.yr-fields { display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; align-items: center; }
+.yr-fields > .label { flex-basis: 100%; }
+.yr-fields label { display: inline-flex; gap: 0.4rem; align-items: center; font-size: 0.95rem; }
+.yr-fields select { width: auto; padding: 0.4rem 0.5rem; }
+.hist { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; height: 6rem; }
+.hbar { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; border: 0; background: none; padding: 0; cursor: pointer; min-width: 0; color: inherit; }
+.hb-n { font-family: var(--mono); font-size: 0.65rem; color: var(--muted); text-align: center; }
+.hb-track { display: flex; align-items: flex-end; }
+.hb-bar { display: block; width: 100%; background: var(--rule); min-height: 2px; }
+.hbar.on .hb-bar { background: var(--anil); }
+.hbar:hover .hb-bar { background: var(--ocre); }
+.hb-y { font-family: var(--mono); font-size: 0.6rem; color: var(--muted); text-align: center; padding-top: 0.2rem; overflow: hidden; }
+.chip[data-state="out"] { background: transparent; border: 1px dashed var(--ocre); color: var(--ocre); }
+.chip[data-state="out"] .v { text-decoration: line-through; }
+.chip[data-state="out"]::before { content: "exceto"; font-family: var(--mono); font-size: 0.66rem; }
+.chip[hidden] { display: none; }
+.group.wide { grid-column: 1 / -1; }
+.group-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.3rem 1rem; align-items: baseline; }
+.group input[type="search"] { max-width: 20rem; padding: 0.35rem 0.5rem; font-size: 0.9rem; }
+.hint { font-size: 0.88rem; color: var(--muted); max-width: 70ch; }
+.hint b { font-weight: 600; color: var(--ink); }
+.active { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.active[hidden] { display: none; }
+.pill { border: 1px solid var(--anil); background: var(--anil-soft); color: var(--ink); border-radius: 2px; padding: 0.2rem 0.5rem; cursor: pointer; font-family: var(--display); font-stretch: 88%; font-size: 0.85rem; }
+.pill.out { border-style: dashed; border-color: var(--ocre); background: transparent; color: var(--ocre); }
+.pill:hover { text-decoration: line-through; }
+.status-actions { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.sub { display: block; font-size: 0.8rem; color: var(--muted); font-weight: 400; margin-top: 0.15rem; }
+table.data.con td, table.data.matrix td { white-space: normal; }
+table.data.con td { min-width: 7.5rem; }
+.stags { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.35rem; }
+.stag { white-space: nowrap; border: 1px solid var(--rule); background: var(--paper); border-radius: 2px; padding: 0.05rem 0.35rem; font-family: var(--display); font-stretch: 88%; font-size: 0.75rem; cursor: pointer; color: var(--muted); }
+.stag:hover { border-color: var(--anil); color: var(--anil); }
+.more-d summary { cursor: pointer; font-family: var(--mono); font-size: 0.72rem; color: var(--anil); margin-top: 0.35rem; }
+.more-d p { font-size: 0.85rem; color: var(--muted); font-weight: 400; margin-top: 0.25rem; max-width: 46ch; }
+.sortbtn { border: 0; background: none; color: inherit; font: inherit; padding: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 0.25em; }
+table.matrix td { min-width: 9.5rem; font-size: 0.9rem; }
+table.matrix td.empty-c { color: var(--rule); }
+.cellbtn { border: 0; background: none; text-align: left; padding: 0; cursor: pointer; color: inherit; font: inherit; display: grid; gap: 0.12rem; }
+.cellbtn:hover { color: var(--anil); }
+.cellbtn sup { font-family: var(--mono); font-size: 0.66rem; color: var(--muted); }
+.cellbtn .top { font-weight: 600; }
+.dimrow { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; margin-bottom: 0.75rem; }
+.dimrow select { width: auto; padding: 0.4rem 0.5rem; }
+.rank { display: grid; grid-template-columns: 2.2rem minmax(6rem, 1fr); align-items: center; gap: 0.5rem; min-width: 12rem; }
+.rank i { display: block; height: 0.6rem; background: var(--anil); min-width: 2px; }
+.loading { color: var(--muted); font-family: var(--mono); font-size: 0.85rem; }
+
+/* ---------- narrow screens ---------- */
+@media (max-width: 860px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--sheet); }
+  .rail {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem;
+    border-right: 0; border-bottom: 1px solid var(--rule); padding-block: 0.7rem 0.6rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); overflow: visible;
+  }
+  .brand b { font-size: 1.15rem; }
+  .brand span, .rail-foot { display: none; }
+  .nav { display: flex; gap: 0.15rem; overflow-x: auto; flex: 1 1 100%; min-width: 0; scrollbar-width: none; }
+  .nav a { grid-template-columns: auto; white-space: nowrap; font-size: 0.95rem; padding: 0.35rem 0.55rem; }
+  .nav a .mono { display: none; }
+  main { padding-block: 1.5rem 3rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .ficha { grid-template-columns: minmax(0, 1fr); }
+  .ficha-side { border-right: 0; border-bottom: 1px dashed var(--rule); grid-auto-flow: column; justify-content: space-between; align-items: center; padding: 0.6rem 1rem; }
+  .more dl { grid-template-columns: minmax(0, 1fr); gap: 0.15rem; }
+  .more dd { margin-bottom: 0.5rem; }
+  .tlist a { grid-template-columns: 3rem minmax(0, 1fr); }
+  .tlist .t-meta { grid-column: 2; justify-items: start; grid-auto-flow: column; justify-content: start; gap: 0.6rem; }
+  .gloss .term { grid-template-columns: minmax(0, 1fr); }
+  .timeline li { grid-template-columns: minmax(0, 1fr); gap: 0.3rem; }
+  .varia li { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+  .years { grid-template-columns: minmax(0, 1fr); }
+  .hb-y { font-size: 0.52rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page:not([hidden]) { animation: in 0.28s ease-out; }
+  @keyframes in { from { transform: translateY(6px); } to { transform: none; } }
+}
+</style>
+</head>
+<body>
+
+<div class="shell">
+  <aside class="rail">
+    <a class="brand" href="#inicio"><b>Quadros de<br>correspondência</b><span>orixás, voduns, inquices, orichas e santos</span></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#inicio" data-nav="inicio"><span class="mono">00</span>Início</a>
+      <a href="#bibliografia" data-nav="bibliografia"><span class="mono">01</span>Bibliografia</a>
+      <a href="#tabelas" data-nav="tabelas"><span class="mono">02</span>Tabelas</a>
+      <a href="#consulta" data-nav="consulta"><span class="mono">03</span>Consulta</a>
+      <a href="#comparar" data-nav="comparar"><span class="mono">04</span>Comparar</a>
+      <a href="#cronologia" data-nav="cronologia"><span class="mono">05</span>Cronologia</a>
+      <a href="#metodologia" data-nav="metodologia"><span class="mono">06</span>Metodologia</a>
+      <a href="#terminologia" data-nav="terminologia"><span class="mono">07</span>Terminologia</a>
+    </nav>
+    <div class="rail-foot"><span>Pesquisa: Bruno R. Véras</span><span class="mono">Atualizado em 2 dez. 2026</span></div>
+  </aside>
+
+  <main>
+    <!-- INÍCIO -->
+    <section class="page" data-page="inicio" aria-labelledby="h-inicio">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="label">Levantamento bibliográfico e tabelas transcritas</span>
+          <h1 id="h-inicio">Ogum é São Jorge no Rio, Santo Antônio na Bahia e <em>San Pedro</em> em Cuba.</h1>
+          <p>As tabelas que põem cada orixá ao lado de um santo católico parecem fixas, mas mudam de cidade para cidade, de nação para nação e de uma década para outra. Este site reúne as obras que apresentam, discutem ou recusam essas tabelas e transcreve as que puderam ser lidas no original.</p>
+          <p class="figures" id="figures"></p>
+        </div>
+        <aside class="varia" aria-label="Variação de Ogum nas fontes">
+          <span class="label">Uma linha, várias respostas</span>
+          <h2>Ogum</h2>
+          <ol id="ogum-strip"></ol>
+          <a href="#comparar" class="mono">Comparar os dezesseis orixás</a>
+        </aside>
+      </div>
+
+      <nav class="routes" aria-label="Partes do site">
+        <a href="#bibliografia"><h3><span class="mono">01</span>Bibliografia</h3><p>Fichas das obras, com comentário, localização da tabela e referência pronta para citar. Filtros por tradição, região, língua e grau de verificação.</p></a>
+        <a href="#tabelas"><h3><span class="mono">02</span>Tabelas</h3><p>As tabelas transcritas linha a linha, com grafia do original e nota sobre como foram conferidas.</p></a>
+        <a href="#consulta"><h3><span class="mono">03</span>Consulta</h3><p>Todas as tabelas numa lista só. Cruze lugar, data de publicação, tradição, tipo de divindade e santo, incluindo ou excluindo cada filtro.</p></a>
+        <a href="#comparar"><h3><span class="mono">04</span>Comparar</h3><p>Escolha um orixá e veja, fonte por fonte, a que santo ele foi associado.</p></a>
+        <a href="#cronologia"><h3><span class="mono">05</span>Cronologia</h3><p>De Nina Rodrigues a 2022: como os quadros surgiram, circularam e foram contestados.</p></a>
+        <a href="#metodologia"><h3><span class="mono">06</span>Metodologia</h3><p>O que conta como tabela, o que significa o asterisco e o que ainda falta conferir em exemplares impressos.</p></a>
+        <a href="#terminologia"><h3><span class="mono">07</span>Terminologia</h3><p>Orixá, vodum, inquice, nação, paralelismo e outros termos usados nas fichas.</p></a>
+      </nav>
+
+      <div class="changes">
+        <h2>Revisão de 2 de dezembro de 2026</h2>
+        <ul>
+          <li>Bastide, <i>As religiões africanas no Brasil</i>, passou de “Não” para “Sim*”: a obra traz um quadro regional, conhecido aqui por uma reprodução secundária.</li>
+          <li>A tabela de Nodal (1979) foi conferida com a digitalização. A linha de Ogún estava errada na transcrição anterior e foi corrigida.</li>
+          <li>O artigo de Romão (2018) foi lido na íntegra: não tem tabela.</li>
+          <li>Entraram tabelas novas, todas lidas no original: Martins (2016), Hedrick (1967), dois capítulos de Prandi (1997 e 2005) e López Sierra (2022).</li>
+          <li>As tabelas de Oro (2002) ganharam paginação dos anexos e a correção de uma nota sobre Oxóssi.</li>
+          <li>Os quadros de Arthur Ramos (1940) e de Waldemar Valente (1955) foram lidos nas digitalizações da UFRJ e transcritos (T-15 a T-18). A Consulta agora mostra quem registrou cada equivalência.</li>
+          <li>Em alemão: Inga Scharf da Silva (2004) traz uma lista orixá–santo para São Paulo na p. 61 (T-19). Entram também, ainda com asterisco, Kockmeyer (1936), Bastide (1948), Vagner Gonçalves da Silva (1994) e Simpson (1965).</li>
+          <li>Nova página, <a href="#consulta">Consulta</a>: as dezenove tabelas numa lista só, com filtros combinados de lugar, data, tradição, tipo de divindade e santo.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BIBLIOGRAFIA -->
+    <section class="page" data-page="bibliografia" aria-labelledby="h-bib" hidden>
+      <header class="page-head">
+        <span class="label">01</span>
+        <h1 id="h-bib">Bibliografia</h1>
+        <p>Cada ficha diz se a obra traz uma tabela de correspondência e com que segurança se sabe disso. Abra a ficha para ler o comentário, ver onde está a tabela e copiar a referência.</p>
+      </header>
+      <div class="legend" aria-label="Legenda">
+        <div><span class="stamp sim">Sim</span> traz tabela</div>
+        <div><span class="stamp parcial">Parcial</span> lista ou tabela incompleta</div>
+        <div><span class="stamp nao">Não</span> só prosa</div>
+        <div><span class="stamp sim inf">Sim*</span> borda tracejada: inferido</div>
+      </div>
+      <div class="tools">
+        <div class="toolrow">
+          <div class="field"><label class="label" for="q-bib">Buscar</label><input type="search" id="q-bib" placeholder="Autor, título, santo, orixá…" autocomplete="off"></div>
+          <div class="field small"><label class="label" for="sort-bib">Ordenar</label>
+            <select id="sort-bib"><option value="ano">Ano</option><option value="autor">Autor</option><option value="secao">Seção</option><option value="tem">Tem tabela</option></select></div>
+        </div>
+        <details class="filters" id="filters-bib" open><summary>Filtros</summary><div class="groups" id="groups-bib"></div></details>
+      </div>
+      <div class="status"><span id="count-bib"></span><button class="linkbtn" id="clear-bib" type="button">Limpar filtros</button></div>
+      <ol class="fichas" id="list-bib"></ol>
+    </section>
+
+    <!-- TABELAS -->
+    <section class="page" data-page="tabelas" aria-labelledby="h-tab" hidden>
+      <header class="page-head">
+        <span class="label">02</span>
+        <h1 id="h-tab">Tabelas transcritas</h1>
+        <p>Só entram aqui tabelas lidas no original, uma reprodução secundária identificada como tal (Bastide via Martins) e uma tabela de blog copiada pelo pesquisador. A grafia é a da fonte. Para cruzar as tabelas entre si, use a <a href="#consulta">Consulta</a>.</p>
+      </header>
+      <div class="tools">
+        <div class="toolrow"><div class="field"><label class="label" for="q-tab">Buscar nas tabelas</label><input type="search" id="q-tab" placeholder="Um santo, um orixá, um vodum…" autocomplete="off"></div></div>
+        <details class="filters" id="filters-tab" open><summary>Filtros</summary><div class="groups" id="groups-tab"></div></details>
+      </div>
+      <div class="status"><span id="count-tab"></span><button class="linkbtn" id="clear-tab" type="button">Limpar filtros</button></div>
+      <ul class="tlist" id="list-tab"></ul>
+    </section>
+
+    <!-- TABELA (detalhe) -->
+    <section class="page" data-page="tabela" aria-labelledby="h-tdet" hidden>
+      <div class="detail-head">
+        <a href="#tabelas" class="back">Todas as tabelas</a>
+        <span class="label" id="tdet-code"></span>
+        <h1 id="h-tdet" style="font-size:clamp(1.9rem,4vw,3rem);font-weight:760"></h1>
+        <dl class="meta" id="tdet-meta"></dl>
+        <p class="note" id="tdet-note"></p>
+      </div>
+      <div class="field" style="max-width:26rem"><label class="label" for="q-tdet">Filtrar linhas</label><input type="search" id="q-tdet" autocomplete="off" placeholder="Digite para filtrar"></div>
+      <div class="scroller"><table class="data" id="tdet-table"></table></div>
+      <p class="note" id="tdet-after" hidden></p>
+      <div id="tdet-extra"></div>
+      <div class="prose"><span class="label">Referência (Chicago)</span><p class="ref" id="tdet-ref"></p><div><button class="copy" type="button" id="tdet-copy">Copiar referência</button></div></div>
+    </section>
+
+    <!-- CONSULTA -->
+    <section class="page" data-page="consulta" aria-labelledby="h-con" hidden>
+      <header class="page-head">
+        <span class="label">03</span>
+        <h1 id="h-con">Consulta</h1>
+        <p>As dezenove tabelas numa lista só. Cada linha é uma divindade num lugar, segundo uma fonte. Combine lugar, data de publicação, tradição, tipo de divindade e santo.</p>
+      </header>
+      <p class="hint">Num filtro, <b>um clique inclui</b>, <b>o segundo exclui</b> e o terceiro desfaz. Dentro de um mesmo grupo, os itens incluídos se somam (Bahia ou Rio); entre grupos, todos precisam valer (Bahia e Santo Antônio). Os números mostram quantas linhas restariam.</p>
+      <div class="tools">
+        <div class="toolrow">
+          <div class="field"><label class="label" for="q-con">Buscar</label><input type="search" id="q-con" placeholder="Nome na fonte, santo, vodum, inquice, comida…" autocomplete="off"></div>
+          <div class="field small" style="flex-basis:auto"><span class="label" id="lbl-view">Ver como</span>
+            <div class="seg" role="group" aria-labelledby="lbl-view"><button type="button" data-view="lista">Lista</button><button type="button" data-view="matriz">Matriz</button><button type="button" data-view="santos">Santos</button></div></div>
+        </div>
+        <div class="years">
+          <div class="yr-fields">
+            <span class="label">Publicação da fonte</span>
+            <label>de <select id="y-from"></select></label>
+            <label>até <select id="y-to"></select></label>
+            <span class="chips" id="y-presets"></span>
+          </div>
+          <div class="hist" id="y-hist" role="group" aria-label="Linhas por ano de publicação"></div>
+        </div>
+        <details class="filters" id="filters-con" open><summary>Filtros</summary><div class="groups" id="groups-con"></div></details>
+      </div>
+      <div class="active" id="active-con" hidden></div>
+      <div class="status"><span id="count-con" class="loading">Carregando os dados…</span><span class="status-actions"><button class="linkbtn" id="copy-con" type="button">Copiar resultado</button><button class="linkbtn" id="clear-con" type="button">Limpar filtros</button></span></div>
+      <div id="out-con"></div>
+    </section>
+
+    <!-- COMPARAR -->
+    <section class="page" data-page="comparar" aria-labelledby="h-cmp" hidden>
+      <header class="page-head">
+        <span class="label">04</span>
+        <h1 id="h-cmp">Comparar</h1>
+        <p>Escolha um orixá. A lista junta as tabelas transcritas que dão um santo para ele, com o nome que a fonte usa (Shangó, Yemayá, Xapanã, Bará…) e o lugar ou a tradição a que a fonte se refere.</p>
+      </header>
+      <div class="orixas" id="orixa-chips" role="group" aria-label="Orixá"></div>
+      <div class="cmp-head"><h2 id="cmp-name"></h2><p id="cmp-sub"></p></div>
+      <div class="legend"><div><span class="base-dot direta"></span>tabela lida no original</div><div><span class="base-dot secundaria"></span>reprodução secundária ou texto enviado</div></div>
+      <div class="scroller"><table class="data" id="cmp-table"></table></div>
+    </section>
+
+    <!-- CRONOLOGIA -->
+    <section class="page" data-page="cronologia" aria-labelledby="h-cro" hidden>
+      <header class="page-head">
+        <span class="label">05</span>
+        <h1 id="h-cro">Cronologia</h1>
+        <p>Os quadros de correspondência têm história. Surgem como notas de etnógrafos, viram tabelas nos anos 1930 e 1940, circulam por compilação e, a partir de 1983, passam a ser recusados por parte das lideranças do Candomblé. Círculo cheio: obra lida nesta pesquisa. Círculo vazio: informação de segunda mão.</p>
+      </header>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- METODOLOGIA -->
+    <section class="page" data-page="metodologia" aria-labelledby="h-met" hidden>
+      <header class="page-head">
+        <span class="label">06</span>
+        <h1 id="h-met">Metodologia</h1>
+        <p>Como as obras foram escolhidas e classificadas, como as tabelas foram transcritas e o que ainda precisa ser conferido.</p>
+      </header>
+      <div class="prose">
+        <h2>Recorte</h2>
+        <p>A pergunta de partida era simples: que livros, artigos e outros materiais apresentam tabelas que associam divindades africanas a santos católicos nas religiões afro-brasileiras e afro-cubanas? A busca cobriu obras em português, espanhol, inglês, francês e alemão, do fim do século XIX a 2022, e incluiu manuais umbandistas e páginas de terreiro, porque é neles que as tabelas mais circulam hoje.</p>
+        <p>O levantamento não é exaustivo. Ficaram de fora, por exemplo, Lydia Cabrera, Natalia Bolívar Aróstegui, René Ribeiro e Gonçalves Fernandes, que ainda não foram examinados.</p>
+
+        <h2>A pergunta “tem tabela?”</h2>
+        <p>Cada obra recebe uma de três respostas.</p>
+        <ul>
+          <li><span class="stamp sim">Sim</span> A obra apresenta as correspondências em tabela ou quadro, ou numa lista organizada por pares, como fazem muitos sites de terreiro.</li>
+          <li><span class="stamp parcial">Parcial</span> Há uma lista estruturada no meio do texto, sem formato de quadro, ou uma tabela que cobre só parte dos orixás.</li>
+          <li><span class="stamp nao">Não</span> As correspondências aparecem só em prosa, ou a obra trata do sincretismo sem listar pares.</li>
+        </ul>
+        <p>O asterisco (e a borda tracejada) indica que a resposta foi inferida de descrições, resenhas, sumários ou citações em outras obras, sem acesso à página em questão. Antes de citar uma obra com asterisco como tendo ou não tendo tabela, confira no exemplar.</p>
+
+        <h2>Base de cada classificação</h2>
+        <ul>
+          <li><b>Original lido.</b> A página ou a tabela foi lida no PDF, na digitalização ou na página web.</li>
+          <li><b>Reprodução secundária.</b> A tabela foi lida na transcrição de outro autor. É o caso de Bastide, conhecido aqui pela reprodução de Martins (2016).</li>
+          <li><b>Texto enviado pelo pesquisador.</b> O conteúdo foi copiado à mão porque o site bloqueia acesso automatizado (Bemzen.com).</li>
+          <li><b>Inferido.</b> Classificação com asterisco, apoiada em fontes secundárias.</li>
+          <li><b>Avaliação anterior.</b> Cinco obras classificadas como “Parcial” numa rodada anterior, sem reconfirmação.</li>
+        </ul>
+
+        <h2>Transcrição</h2>
+        <ul>
+          <li>Nomes de divindades e de santos seguem a grafia de cada fonte (Ogún, Oxôssi, Bomfim, São Jeronymo). Nada foi padronizado nas tabelas.</li>
+          <li>Quando a tabela foi rearranjada (estados em colunas, a família repetida em cada linha, duas tabelas unidas por um nome), a nota da tabela diz o que mudou.</li>
+          <li>Célula vazia significa que o original não dá correspondente. Um hífen reproduz o hífen do original.</li>
+          <li>As páginas “Consulta” e “Comparar” agrupam nomes diferentes sob um nome comum (Shangó e Xangô, Babalú Ayé e Omolu, Bará e Exu; San Jorge, St. George e S. Jorge). O nome da fonte continua visível em cada linha.</li>
+        </ul>
+
+        <h2>Como a Consulta foi montada</h2>
+        <p>Cada célula das tabelas virou uma linha: uma divindade, um lugar, uma fonte. Quando a fonte marca lugares dentro da mesma célula, a linha foi dividida: Nodal separa Bahia e Rio, Hedrick escreve “at Bahia” e “at Rio”, Oro dá São Jorge “no Sul” e Santo Antônio “na Bahia”. As formas jovem e velha de Xangô e Xapanã no Batuque e o par Odé/Otim também viraram linhas separadas.</p>
+        <p>O ano é o da publicação da obra que traz a tabela. Para Bastide vale 1960, embora a tabela seja conhecida aqui pela reprodução de Martins (2016); a tabela de títulos marianos do próprio Martins entra com 2016. A página do centro Machado da Luz Dourada não tem data e aparece com o ano do acesso, 2026.</p>
+        <p>Os santos foram padronizados para permitir o filtro: “S. Jorge”, “San Jorge” e “St. George” contam como São Jorge; “Nossa Senhora da Candelária” conta como N. S. das Candeias; “Nossa Senhora do Bomfim”, como aparece na reprodução de Bastide, conta como Senhor do Bonfim. Glosas de Hedrick como “wife of St. Jerome” não contam como correspondência. Tabelas sem santo (as equivalências nagô, gêge e congo de Tancredo e os exus da Linha Cruzada) entram com a marca “sem santo”.</p>
+        <p>Os quadros de Ramos (1940) e Valente (1955) vão do santo às divindades e dão, para cada nome, o lugar e a inicial de quem registrou a equivalência. Na Consulta, cada nome em cada lugar vira uma linha, com o pesquisador citado (filtro próprio). Por isso as duas obras respondem por mais da metade das linhas, e a contagem de santos deve ser lida com isso em mente. Nomes que não são de orixá, como Tempo, Katendê, Sereia do Mar ou Caboclo Bom, ficam como “outra designação”.</p>
+
+        <h2>Onde se procurou</h2>
+        <p>Catálogos e repositórios (Google Books, SciELO, ERIC, repositórios da UFJF, da UFC e da USP), páginas dos próprios autores, ResearchGate, a base Consensus, buscas gerais na web e dois PDFs enviados pelo pesquisador: o artigo de Ari Pedro Oro e uma cópia de <i>As mirongas de Umbanda</i>, de Tancredo da Silva Pinto.</p>
+
+        <h2>Correções feitas</h2>
+        <ul>
+          <li>Nodal (1979): na transcrição anterior, a linha de Ogún repetia na coluna “Brasil” os santos de Shangó. O original dá San Jorge.</li>
+          <li>Oro (2002): uma nota anterior atribuía à tabela de Oro uma variação de Oxóssi entre Rio e Bahia. A tabela só marca a variação de Ogum (São Jorge no Sul, Santo Antônio na Bahia).</li>
+          <li>Bastide passou de “Não” para “Sim*”.</li>
+          <li>Ramos (1940) e Valente (1955) passaram de “Sim*” para “Sim”: os dois quadros foram lidos nas digitalizações da Biblioteca Digital de Obras Raras da UFRJ.</li>
+          <li>Herskovits: o 2º Congresso Afro-Brasileiro foi em janeiro de 1937, não em 1936.</li>
+        </ul>
+
+        <h2>O que falta conferir em exemplares</h2>
+        <ol>
+          <li>Herskovits (1937): ler o quadro nas pp. 640–641 da <i>American Anthropologist</i> ou na reedição de 1966 (pp. 327–328).</li>
+          <li>Bastide: confirmar as pp. 364–369 do quadro, transcrever os orixás que Martins não reproduz e ler a nota que cita quadros de outros autores para a Bahia e para Porto Alegre.</li>
+          <li>Frei Thomás Kockmeyer, “Candomblé”, <i>Santo Antônio</i> 14, n. 1 (1936), pp. 25–36: quadro baiano na p. 32 segundo Bastide. Não digitalizado; acervo provável no Arquivo Provincial Franciscano do Recife.</li>
+          <li>Vagner Gonçalves da Silva, <i>Candomblé e umbanda</i> (1994): localizar a página do Quadro 2. Bastide, “Dans les Amériques noires” (<i>Annales</i>, 1948): ler o quadro comparativo.</li>
+          <li>Ortiz (1906): verificar se as equivalências da seção sobre Shangó, Ifá, Yemanyá, Oshooshi e Ogún formam uma lista.</li>
+          <li>Verger, <i>Notas sobre o culto aos orixás e voduns</i>: apêndices a partir da p. 501.</li>
+          <li>Prandi, <i>Herdeiras do Axé</i>: conferir o ano (1996 ou 1997) e a página da tabela no livro impresso.</li>
+          <li>Ainda sem nenhuma verificação: Costa Lima, Parés, Brandon, Murphy, os livros de Matta e Silva e o manual de Tancredo e Byron Torres de Freitas.</li>
+          <li>Em alemão, ainda não abertos: Horst H. Figge, <i>Geisterkult, Besessenheit und Magie in der Umbanda-Religion Brasiliens</i> (1973); Hubert Fichte, <i>Xango</i> (1976); Angelina Pollak-Eltz, <i>Trommel und Trance</i> (1995); Bettina E. Schmidt, <i>Von Geistern, Orichas und den Puertoricanern</i> (1995); o catálogo <i>Entre Terra e Mar</i> do Weltkulturen Museum (2017); Maik Sadzio, <i>Gespräche mit den Orixás</i> (2012).</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- TERMINOLOGIA -->
+    <section class="page" data-page="terminologia" aria-labelledby="h-ter" hidden>
+      <header class="page-head">
+        <span class="label">07</span>
+        <h1 id="h-ter">Terminologia</h1>
+        <p>Definições curtas, pensadas para ler as fichas e as tabelas. Termos nativos variam de casa para casa; quando um termo tem usos diferentes conforme a tradição, a definição diz qual uso vale aqui.</p>
+      </header>
+      <div class="field" style="max-width:26rem"><label class="label" for="q-ter">Buscar termo</label><input type="search" id="q-ter" autocomplete="off" placeholder="Ex.: inquice, paralelismo"></div>
+      <div class="gloss" id="gloss"></div>
+    </section>
+
+    <footer class="foot"><span>Pesquisa: Bruno R. Véras</span><span>Revisão de 2 de dezembro de 2026</span><span>Acompanha os arquivos Tabelas_Orixa_Santo_Correspondencias.docx e Tabelas_Orixa_Santo_Fontes_Diretas.xlsx</span></footer>
+  </main>
+</div>
+
+<script>
+(async function () {
+  "use strict";
+  let D;
+  try {
+    const res = await fetch("dados.json");
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    D = await res.json();
+  } catch (err) {
+    const msg = document.createElement("p");
+    msg.className = "note";
+    msg.textContent = "Não foi possível carregar os dados do site. Recarregue a página; se o problema continuar, as páginas de texto seguem disponíveis no menu.";
+    document.querySelector("main").prepend(msg);
+    const show = () => { const h = location.hash.slice(1) || "inicio"; document.querySelectorAll(".page").forEach(sec => (sec.hidden = sec.dataset.page !== h)); };
+    window.addEventListener("hashchange", show); show();
+    return;
+  }
+  D.comparar = D.registros.filter(r => r.o && r.s).map(r => ({
+    orixa: r.o, tabela: r.t, fonte: r.fo, ano: r.a, base: r.b, nome: r.d, santo: r.s,
+    contexto: (r.l === "Não indicado" ? "Lugar não indicado" : r.l) + (r.r[0] === "Não especificada" ? "" : " · " + r.r.join(", "))
+  }));
+  const $ = (s, r) => (r || document).querySelector(s);
+  const el = (tag, attrs, ...kids) => {
+    const n = document.createElement(tag);
+    if (attrs) for (const k in attrs) {
+      if (k === "class") n.className = attrs[k];
+      else if (k === "text") n.textContent = attrs[k];
+      else if (k === "html") n.innerHTML = attrs[k];
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), attrs[k]);
+      else if (attrs[k] !== false && attrs[k] != null) n.setAttribute(k, attrs[k]);
+    }
+    for (const k of kids.flat()) if (k != null) n.append(k.nodeType ? k : document.createTextNode(k));
+    return n;
+  };
+  const norm = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function highlight(text, q) {
+    const t = esc(text);
+    if (!q) return t;
+    const nt = norm(text), nq = norm(q);
+    const i = nt.indexOf(nq);
+    if (i < 0) return t;
+    return esc(text.slice(0, i)) + "<mark>" + esc(text.slice(i, i + q.length)) + "</mark>" + esc(text.slice(i + q.length));
+  }
+
+  const BASE = {
+    direta: "Original lido", secundaria: "Reprodução secundária lida", usuario: "Texto enviado pelo pesquisador",
+    inferida: "Inferido de fontes secundárias", anterior: "Avaliação anterior, não reconfirmada"
+  };
+  const SECAO_CODE = { "Obra acadêmica": "A", "Manual umbandista": "M", "Página web": "W", "Artigo de periódico": "P", "Fonte em outra língua": "I" };
+  const SECAO_ORDER = Object.keys(SECAO_CODE);
+  const periodo = y => y < 1940 ? "Até 1939" : y < 1970 ? "1940–1969" : y < 2000 ? "1970–1999" : "2000 em diante";
+  const PERIODOS = ["Até 1939", "1940–1969", "1970–1999", "2000 em diante"];
+  const temKey = t => t.replace("*", "");
+  const code = id => id[0].toUpperCase() + "-" + id.slice(1);
+  const tcode = id => "T-" + id.slice(1);
+  const byId = Object.fromEntries(D.bib.map(b => [b.id, b]));
+  const tabById = Object.fromEntries(D.tabelas.map(t => [t.id, t]));
+  const yearLabel = b => b.id === "a16" ? "1896–1900" : b.id === "w02" ? "acesso 2026" : b.id === "w05" ? "s.d." : (b.id === "m08" || b.id === "m09") ? "s.d." : String(b.ano);
+
+  function stamp(tem) {
+    const k = temKey(tem);
+    const cls = { "Sim": "sim", "Parcial": "parcial", "Não": "nao" }[k];
+    return el("span", { class: "stamp " + cls + (tem.includes("*") ? " inf" : ""), title: tem.includes("*") ? "Classificação inferida" : "Classificação", text: tem });
+  }
+
+  async function copyText(btn, text) {
+    const done = () => { const old = btn.textContent; btn.textContent = "Copiado"; setTimeout(() => (btn.textContent = old), 1500); };
+    try { await navigator.clipboard.writeText(text); done(); }
+    catch (e) {
+      const r = document.createRange(); const target = btn.closest("dd, .prose")?.querySelector(".ref");
+      if (target) { r.selectNodeContents(target); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = "Texto selecionado"; }
+    }
+  }
+
+  /* ---------------- figures and Ogum strip ---------------- */
+  const langs = new Set(D.bib.map(b => b.lingua));
+  $("#figures").innerHTML = `<span><b>${D.bib.length}</b> obras</span><span><b>${D.tabelas.length}</b> tabelas transcritas</span><span><b>${D.registros.length}</b> linhas na consulta</span><span><b>${langs.size}</b> línguas</span><span>de <b>1896</b> a <b>2022</b></span>`;
+  const pick = [
+    ["t01", "Cuba", "Cuba", "Nodal 1979"],
+    ["t07", "Rio de Janeiro", "Rio de Janeiro", "Tancredo 1957"],
+    ["t07", "Bahia", "Bahia", "Tancredo 1957"],
+    ["t11", "Pernambuco", "Recife", "Bastide, via Martins"],
+    ["t11", "Alagoas", "Alagoas", "Bastide, via Martins"],
+    ["t04", "Rio Grande do Sul", "Batuque gaúcho", "Oro 2002"],
+    ["t13", "São Paulo", "Mina em São Paulo", "Prandi 2005"]
+  ];
+  const strip = $("#ogum-strip");
+  for (const [tid, est, where, who] of pick) {
+    const r = D.registros.find(x => x.o === "Ogum" && x.t === tid && x.e === est && x.s && (tid !== "t13" || x.d === "Ogum"));
+    if (!r) continue;
+    const c = { santo: r.s };
+    strip.append(el("li", null,
+      el("a", { class: "where", href: "#" + tid, style: "color:inherit;text-decoration:none" }, where, el("small", { text: who })),
+      el("span", { class: "saint", text: c.santo })));
+  }
+
+  /* ---------------- generic filter groups ---------------- */
+  function makeFilters(container, groups, onChange) {
+    const state = {};
+    container.innerHTML = "";
+    for (const g of groups) {
+      state[g.key] = new Set();
+      const chips = el("div", { class: "chips", role: "group", "aria-label": g.label });
+      for (const opt of g.options) {
+        const b = el("button", { type: "button", class: "chip", "aria-pressed": "false", "data-g": g.key, "data-v": opt },
+          opt, el("span", { class: "n", text: "" }));
+        b.addEventListener("click", () => {
+          const on = b.getAttribute("aria-pressed") !== "true";
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+          on ? state[g.key].add(opt) : state[g.key].delete(opt);
+          onChange();
+        });
+        chips.append(b);
+      }
+      container.append(el("div", { class: "group" }, el("span", { class: "label", text: g.label }), chips));
+    }
+    return {
+      state,
+      clear() { for (const k in state) state[k].clear(); container.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "false")); },
+      counts(fn) { container.querySelectorAll(".chip").forEach(c => { const n = fn(c.dataset.g, c.dataset.v); c.querySelector(".n").textContent = n; c.disabled = n === 0 && c.getAttribute("aria-pressed") !== "true"; }); }
+    };
+  }
+  const uniq = (arr) => [...new Set(arr)];
+  const sortPt = (a, b) => a.localeCompare(b, "pt");
+
+  /* ---------------- bibliography ---------------- */
+  const bibVal = {
+    secao: b => [b.secao], tem: b => [temKey(b.tem)], base: b => [BASE[b.base]], lingua: b => [b.lingua],
+    trad: b => b.tradicoes, reg: b => b.regioes, per: b => [periodo(b.ano)], tab: b => [b.tabelas.length ? "Com tabela transcrita neste site" : "Sem tabela transcrita"]
+  };
+  const bibGroups = [
+    { key: "tem", label: "Tem tabela?", options: ["Sim", "Parcial", "Não"] },
+    { key: "base", label: "Base da classificação", options: Object.values(BASE) },
+    { key: "secao", label: "Seção", options: SECAO_ORDER },
+    { key: "trad", label: "Tradição", options: uniq(D.bib.flatMap(b => b.tradicoes)).sort(sortPt) },
+    { key: "reg", label: "Região", options: uniq(D.bib.flatMap(b => b.regioes)).sort(sortPt) },
+    { key: "lingua", label: "Língua", options: ["Português", "Espanhol", "Inglês", "Francês", "Alemão"] },
+    { key: "per", label: "Período", options: PERIODOS },
+    { key: "tab", label: "Neste site", options: ["Com tabela transcrita neste site", "Sem tabela transcrita"] }
+  ];
+  const fb = makeFilters($("#groups-bib"), bibGroups, renderBib);
+  const sectionCounter = {};
+  const bibCodes = {};
+  for (const sec of SECAO_ORDER) {
+    D.bib.filter(b => b.secao === sec).forEach((b, i) => { bibCodes[b.id] = SECAO_CODE[sec] + "-" + String(i + 1).padStart(2, "0"); });
+  }
+  const open = new Set();
+
+  function bibMatches(b, skipKey) {
+    for (const g of bibGroups) {
+      if (g.key === skipKey) continue;
+      const sel = fb.state[g.key];
+      if (sel.size && !bibVal[g.key](b).some(v => sel.has(v))) return false;
+    }
+    const q = norm($("#q-bib").value.trim());
+    if (q) {
+      const hay = norm([b.autor, b.titulo, b.tipo, b.coment, b.ref, b.tradicoes.join(" "), b.regioes.join(" ")].join(" "));
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+
+  function renderBib() {
+    const q = $("#q-bib").value.trim();
+    const sort = $("#sort-bib").value;
+    const temOrder = { "Sim": 0, "Parcial": 1, "Não": 2 };
+    let list = D.bib.filter(b => bibMatches(b));
+    list.sort((a, b) =>
+      sort === "autor" ? sortPt(a.autor, b.autor) || a.ano - b.ano :
+      sort === "secao" ? bibCodes[a.id].localeCompare(bibCodes[b.id]) :
+      sort === "tem" ? temOrder[temKey(a.tem)] - temOrder[temKey(b.tem)] || a.tem.length - b.tem.length || a.ano - b.ano :
+      a.ano - b.ano || sortPt(a.autor, b.autor));
+    fb.counts((g, v) => D.bib.filter(b => bibMatches(b, g) && bibVal[g](b).includes(v)).length);
+    $("#count-bib").textContent = `${list.length} de ${D.bib.length} obras`;
+    const ul = $("#list-bib"); ul.innerHTML = "";
+    if (!list.length) { ul.append(el("li", { class: "empty", text: "Nenhuma obra com esses critérios. Tire um filtro ou mude a busca." })); return; }
+    for (const b of list) ul.append(ficha(b, q));
+  }
+
+  function ficha(b, q) {
+    const isOpen = open.has(b.id);
+    const moreId = "more-" + b.id;
+    const li = el("li", { class: "ficha", id: b.id });
+    const side = el("div", { class: "ficha-side" }, el("span", { class: "code", text: bibCodes[b.id] }), stamp(b.tem));
+    const tags = el("div", { class: "tags" },
+      el("span", { class: "tag lang", text: b.lingua }),
+      ...b.tradicoes.map(t => el("span", { class: "tag", text: t })),
+      ...b.regioes.map(t => el("span", { class: "tag", text: t })));
+    const btn = el("button", { class: "toggle", type: "button", "aria-expanded": String(isOpen), "aria-controls": moreId, text: isOpen ? "Fechar ficha" : "Abrir ficha" });
+    const more = el("div", { class: "more", id: moreId });
+    more.hidden = !isOpen;
+    const refDd = el("dd", null, el("p", { class: "ref", html: highlight(b.ref, q) }));
+    const cbtn = el("button", { class: "copy", type: "button", text: "Copiar referência" });
+    cbtn.addEventListener("click", () => copyText(cbtn, b.ref));
+    refDd.append(cbtn);
+    const dl = el("dl", null,
+      el("dt", { text: "Comentário" }), el("dd", { html: highlight(b.coment, q) }),
+      el("dt", { text: "Onde está" }), el("dd", { text: b.pag }),
+      el("dt", { text: "Base" }), el("dd", { text: BASE[b.base] }),
+      el("dt", { text: "Seção" }), el("dd", { text: b.secao }),
+      el("dt", { text: "Referência" }), refDd);
+    if (b.tabelas.length) {
+      const links = el("dd", { class: "tags" }, ...b.tabelas.map(t => el("a", { href: "#" + t, class: "mono", text: tcode(t) + " " + tabById[t].titulo })));
+      links.style.display = "grid"; links.style.gap = "0.3rem";
+      dl.append(el("dt", { text: "Tabelas" }), links);
+    }
+    more.append(dl);
+    btn.addEventListener("click", () => {
+      const now = more.hidden;
+      more.hidden = !now; btn.setAttribute("aria-expanded", String(now)); btn.textContent = now ? "Fechar ficha" : "Abrir ficha";
+      now ? open.add(b.id) : open.delete(b.id);
+    });
+    const main = el("div", { class: "ficha-main" },
+      el("span", { class: "who", html: highlight(b.autor, q) + " · " + esc(yearLabel(b)) }),
+      el("h3", { html: highlight(b.titulo, q) }),
+      el("p", { class: "kind", html: highlight(b.tipo, q) }),
+      tags, btn, more);
+    li.append(side, main);
+    return li;
+  }
+  $("#q-bib").addEventListener("input", renderBib);
+  $("#sort-bib").addEventListener("change", renderBib);
+  $("#clear-bib").addEventListener("click", () => { fb.clear(); $("#q-bib").value = ""; renderBib(); });
+
+  /* ---------------- tables list ---------------- */
+  const tabVal = {
+    base: t => [BASE[t.base]], trad: t => t.tradicoes, reg: t => t.regioes.length ? t.regioes : ["Sem região definida"],
+    santo: t => [t.linhas.some(r => r.some(c => /S[ãa]o |Santa |San |Nossa Senhora|N\. ?S\.|Virgen|Virgem|Jesus|St\.|Saint|Senhor|Sts\./.test(c))) ? "Com santos católicos" : "Sem santos (outras correspondências)"]
+  };
+  const tabGroups = [
+    { key: "base", label: "Base", options: uniq(D.tabelas.map(t => BASE[t.base])) },
+    { key: "santo", label: "Conteúdo", options: ["Com santos católicos", "Sem santos (outras correspondências)"] },
+    { key: "trad", label: "Tradição", options: uniq(D.tabelas.flatMap(t => t.tradicoes)).sort(sortPt) },
+    { key: "reg", label: "Região", options: uniq(D.tabelas.flatMap(t => t.regioes.length ? t.regioes : ["Sem região definida"])).sort(sortPt) }
+  ];
+  const ft = makeFilters($("#groups-tab"), tabGroups, renderTabs);
+  function tabMatches(t, skipKey) {
+    for (const g of tabGroups) {
+      if (g.key === skipKey) continue;
+      const sel = ft.state[g.key];
+      if (sel.size && !tabVal[g.key](t).some(v => sel.has(v))) return false;
+    }
+    const q = norm($("#q-tab").value.trim());
+    if (q) {
+      const hay = norm([t.titulo, t.fonte, t.nota, t.colunas.join(" "), t.linhas.flat().join(" "), t.extra ? t.extra.linhas.flat().join(" ") : ""].join(" "));
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+  function renderTabs() {
+    const list = D.tabelas.filter(t => tabMatches(t));
+    ft.counts((g, v) => D.tabelas.filter(t => tabMatches(t, g) && tabVal[g](t).includes(v)).length);
+    $("#count-tab").textContent = `${list.length} de ${D.tabelas.length} tabelas`;
+    const ul = $("#list-tab"); ul.innerHTML = "";
+    if (!list.length) { ul.append(el("li", { class: "empty", text: "Nenhuma tabela com esses critérios." })); return; }
+    for (const t of list) {
+      ul.append(el("li", null, el("a", { href: "#" + t.id },
+        el("span", { class: "mono", text: tcode(t.id) }),
+        el("span", { style: "display:grid;gap:0.15rem;min-width:0" }, el("span", { class: "t-title", text: t.titulo }), el("span", { class: "t-src", text: t.fonte })),
+        el("span", { class: "t-meta" }, el("span", { class: "mono", text: t.linhas.length + " linhas" }), el("span", { class: "tag", text: BASE[t.base] })))));
+    }
+  }
+  $("#q-tab").addEventListener("input", renderTabs);
+  $("#clear-tab").addEventListener("click", () => { ft.clear(); $("#q-tab").value = ""; renderTabs(); });
+
+  /* ---------------- table detail ---------------- */
+  let currentTable = null;
+  function buildTable(table, cols, rows, q) {
+    table.innerHTML = "";
+    const thead = el("thead", null, el("tr", null, ...cols.map(c => el("th", { scope: "col", text: c }))));
+    const nq = norm(q);
+    const tbody = el("tbody");
+    let n = 0;
+    for (const r of rows) {
+      if (nq && !norm(r.join(" ")).includes(nq)) continue;
+      n++;
+      tbody.append(el("tr", null, ...r.map(c => el("td", { html: highlight(c, q) }))));
+    }
+    if (!n) tbody.append(el("tr", null, el("td", { colspan: cols.length, text: "Nenhuma linha contém esse texto." })));
+    table.append(thead, tbody);
+  }
+  function showTable(id) {
+    const t = tabById[id]; currentTable = t;
+    $("#tdet-code").textContent = tcode(t.id);
+    $("#h-tdet").textContent = t.titulo;
+    const b = byId[t.entrada];
+    $("#tdet-meta").innerHTML = "";
+    const meta = [["Fonte", t.fonte], ["Base", BASE[t.base]], ["Tradição", t.tradicoes.join(", ")], ["Região", t.regioes.join(", ") || "Não especificada"]];
+    for (const [k, v] of meta) $("#tdet-meta").append(el("div", null, el("dt", { class: "label", text: k }), el("dd", { text: v })));
+    $("#tdet-meta").append(el("div", null, el("dt", { class: "label", text: "Ficha" }), el("dd", null, el("a", { href: "#" + b.id, text: bibCodes[b.id] + " " + b.autor + " (" + yearLabel(b) + ")" }))));
+    $("#tdet-note").textContent = t.nota;
+    $("#q-tdet").value = "";
+    buildTable($("#tdet-table"), t.colunas, t.linhas, "");
+    const after = $("#tdet-after"); after.hidden = !t.depois; after.textContent = t.depois || "";
+    const ex = $("#tdet-extra"); ex.innerHTML = "";
+    if (t.extra) {
+      const tbl = el("table", { class: "data" });
+      buildTable(tbl, t.extra.colunas, t.extra.linhas, "");
+      ex.append(el("p", { class: "caption", text: t.extra.titulo }), el("div", { class: "scroller" }, tbl));
+    }
+    $("#tdet-ref").textContent = t.ref;
+  }
+  $("#q-tdet").addEventListener("input", () => { if (currentTable) buildTable($("#tdet-table"), currentTable.colunas, currentTable.linhas, $("#q-tdet").value.trim()); });
+  $("#tdet-copy").addEventListener("click", e => currentTable && copyText(e.currentTarget, currentTable.ref));
+
+  /* ---------------- compare ---------------- */
+  let currentOrixa = "Ogum";
+  try { const s = localStorage.getItem("quadros-orixa"); if (s && D.canon.includes(s)) currentOrixa = s; } catch (e) {}
+  const chipsBox = $("#orixa-chips");
+  for (const o of D.canon) {
+    const n = D.comparar.filter(c => c.orixa === o).length;
+    const b = el("button", { type: "button", class: "chip", "aria-pressed": String(o === currentOrixa) }, o, el("span", { class: "n", text: n }));
+    b.addEventListener("click", () => { currentOrixa = o; try { localStorage.setItem("quadros-orixa", o); } catch (e) {} renderCompare(); });
+    chipsBox.append(b);
+  }
+  function renderCompare() {
+    chipsBox.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.firstChild.textContent === currentOrixa)));
+    const rows = D.comparar.filter(c => c.orixa === currentOrixa);
+    $("#cmp-name").textContent = currentOrixa;
+    const names = uniq(rows.map(r => r.nome)).join(", ");
+    const cor = D.cores[currentOrixa];
+    $("#cmp-sub").textContent = `${rows.length} correspondências em ${uniq(rows.map(r => r.tabela)).length} tabelas. Nomes nas fontes: ${names}.` + (cor ? ` Cores das roupas no Batuque gaúcho, segundo Oro (2002): ${cor.cores}.` : "");
+    const table = $("#cmp-table"); table.innerHTML = "";
+    table.append(el("thead", null, el("tr", null, ...["Fonte", "Lugar ou tradição", "Nome na fonte", "Santo(s)"].map(c => el("th", { scope: "col", text: c })))));
+    const tb = el("tbody");
+    rows.sort((a, b) => a.ano - b.ano || a.tabela.localeCompare(b.tabela));
+    for (const r of rows) {
+      tb.append(el("tr", null,
+        el("td", null, el("span", { class: "base-dot " + r.base, title: BASE[r.base] }), el("a", { href: "#" + r.tabela, text: r.fonte }), el("span", { class: "mono", style: "display:block;color:var(--muted);font-size:0.72rem;margin-top:0.15rem", text: tcode(r.tabela) })),
+        el("td", { text: r.contexto }), el("td", { text: r.nome }), el("td", { text: r.santo })));
+    }
+    table.append(tb);
+  }
+
+  /* ---------------- consulta: every table in one list ---------------- */
+  const R = D.registros.map((r, i) => ({ ...r, i,
+    txt: norm([r.d, r.o, r.s, r.S.join(" "), r.l, r.e, r.r.join(" "), r.fo, r.q, r.n, r.f, r.c.join(" "), (r.pe || []).join(" ")].join(" ")) }));
+  const OUTRA = "Outra divindade ou nenhuma";
+  const SEM = "Sem santo";
+  const GRUPOS = ["Cristo e Deus", "Nossa Senhora", "Santo", "Santa", "Arcanjo", "Diabo", "Sacramento", "Outras figuras", SEM];
+  const saintCount = {};
+  R.forEach(r => r.S.forEach(x => { saintCount[x] = (saintCount[x] || 0) + 1; }));
+  const SANTOS = Object.keys(saintCount).sort((a, b) => saintCount[b] - saintCount[a] || sortPt(a, b));
+  const FONTES = uniq(R.slice().sort((a, b) => a.a - b.a || a.t.localeCompare(b.t)).map(r => r.fo));
+  const ESTADOS = ["Bahia", "Pernambuco", "Alagoas", "Rio de Janeiro", "São Paulo", "Rio Grande do Sul", "Pará"];
+  const REGIOES = ["Nordeste", "Norte", "Sudeste", "Sul", "Brasil, lugar não indicado", "Cuba", "Haiti"];
+  const PESQ = uniq(R.flatMap(r => r.pe || [])).sort(sortPt);
+  const CG = [
+    { key: "rg", label: "Região", get: r => [r.rg], options: REGIOES },
+    { key: "e", label: "Estado", get: r => [r.e], options: ESTADOS },
+    { key: "r", label: "Tradição", get: r => r.r, options: uniq(R.flatMap(r => r.r)).sort(sortPt) },
+    { key: "c", label: "Tipo de divindade", get: r => r.c, options: ["Orixá", "Oricha", "Vodum", "Inquice", "Lwa", "Entidade de Umbanda", "Exu e pombagira", "Outra designação"] },
+    { key: "o", label: "Orixá (nome padronizado)", get: r => [r.o || OUTRA], options: [...D.canon, OUTRA] },
+    { key: "g", label: "Figura católica", get: r => (r.S.length ? uniq(r.S.map(x => D.santos[x])) : [SEM]), options: GRUPOS },
+    { key: "S", label: "Santo (nome padronizado)", get: r => r.S, options: SANTOS, saints: true },
+    { key: "fo", label: "Fonte", get: r => [r.fo], options: FONTES },
+    { key: "sec", label: "Tipo de obra", get: r => [r.sec], options: SECAO_ORDER.filter(x => R.some(r => r.sec === x)) },
+    { key: "b", label: "Base da transcrição", get: r => [BASE[r.b]], options: uniq(R.map(r => BASE[r.b])) },
+    { key: "li", label: "Língua da fonte", get: r => [r.li], options: uniq(R.map(r => r.li)) },
+    { key: "pe", label: "Pesquisador citado (Ramos e Valente)", get: r => r.pe || [], options: PESQ }
+  ];
+  const YEARS = uniq(R.map(r => r.a)).sort((a, b) => a - b);
+  const Y0 = YEARS[0], Y1 = YEARS[YEARS.length - 1];
+  const ylab = y => (y === 2026 ? "2026 (acesso)" : String(y));
+  const CS = { f: {}, from: Y0, to: Y1, q: "", view: "lista", all: false, sort: ["a", 1], showAllSaints: false, dim: "e" };
+  CG.forEach(g => { CS.f[g.key] = new Map(); });
+  try { const v = localStorage.getItem("quadros-vista"); if (["lista", "matriz", "santos"].includes(v)) CS.view = v; } catch (e) {}
+  let lastList = [];
+
+  function cMatch(r, skip) {
+    if (skip !== "year" && (r.a < CS.from || r.a > CS.to)) return false;
+    if (CS.q && !r.txt.includes(CS.q)) return false;
+    for (const g of CG) {
+      if (g.key === skip) continue;
+      const m = CS.f[g.key];
+      if (!m.size) continue;
+      const vals = g.get(r);
+      const inc = [];
+      for (const [v, st] of m) {
+        if (st === "out") { if (vals.includes(v)) return false; }
+        else inc.push(v);
+      }
+      if (inc.length) {
+        const ok = g.saints && CS.all ? inc.every(v => vals.includes(v)) : inc.some(v => vals.includes(v));
+        if (!ok) return false;
+      }
+    }
+    return true;
+  }
+
+  /* filter groups */
+  const chipEls = {};
+  const groupsCon = $("#groups-con");
+  for (const g of CG) {
+    const chips = el("div", { class: "chips", role: "group", "aria-label": g.label });
+    chipEls[g.key] = g.options.map(opt => {
+      const b = el("button", { type: "button", class: "chip", "aria-pressed": "false", "data-v": opt },
+        el("span", { class: "v", text: opt }), el("span", { class: "n" }));
+      b.addEventListener("click", () => cycle(g.key, opt));
+      chips.append(b);
+      return b;
+    });
+    const head = el("div", { class: "group-head" }, el("span", { class: "label", text: g.label }));
+    const box = el("div", { class: "group" + (g.saints ? " wide" : "") }, head);
+    if (g.saints) {
+      const mode = el("button", { type: "button", class: "linkbtn", id: "saint-mode" });
+      mode.addEventListener("click", () => { CS.all = !CS.all; renderCon(); });
+      head.append(mode);
+      const sq = el("input", { type: "search", id: "saint-q", placeholder: "Procurar um santo nesta lista", autocomplete: "off", "aria-label": "Procurar um santo na lista de filtros" });
+      sq.addEventListener("input", renderCon);
+      const more = el("button", { type: "button", class: "linkbtn", id: "saint-more" });
+      more.addEventListener("click", () => { CS.showAllSaints = !CS.showAllSaints; renderCon(); });
+      box.append(sq, chips, el("div", null, more));
+    } else box.append(chips);
+    groupsCon.append(box);
+  }
+  function cycle(key, v) {
+    const m = CS.f[key], st = m.get(v);
+    if (!st) m.set(v, "in"); else if (st === "in") m.set(v, "out"); else m.delete(v);
+    renderCon();
+  }
+
+  /* years */
+  const yf = $("#y-from"), yt = $("#y-to"), hist = $("#y-hist");
+  YEARS.forEach(y => { yf.append(el("option", { value: y, text: ylab(y) })); yt.append(el("option", { value: y, text: ylab(y) })); });
+  yf.addEventListener("change", () => { CS.from = +yf.value; if (CS.from > CS.to) CS.to = CS.from; renderCon(); });
+  yt.addEventListener("change", () => { CS.to = +yt.value; if (CS.to < CS.from) CS.from = CS.to; renderCon(); });
+  const PRESETS = [["Tudo", 0, 9999], ["Até 1969", 0, 1969], ["1970–1999", 1970, 1999], ["2000 em diante", 2000, 9999]];
+  for (const [label, lo, hi] of PRESETS) {
+    const b = el("button", { type: "button", class: "chip", text: label });
+    b.addEventListener("click", () => {
+      const inside = YEARS.filter(y => y >= lo && y <= hi);
+      CS.from = inside[0]; CS.to = inside[inside.length - 1]; renderCon();
+    });
+    $("#y-presets").append(b);
+  }
+  function renderHist() {
+    const pool = R.filter(r => cMatch(r, "year"));
+    const counts = YEARS.map(y => pool.filter(r => r.a === y).length);
+    const max = Math.max(1, ...counts);
+    hist.innerHTML = "";
+    YEARS.forEach((y, i) => {
+      const on = y >= CS.from && y <= CS.to;
+      const fontes = uniq(pool.filter(r => r.a === y).map(r => r.fo)).join("; ");
+      const b = el("button", { type: "button", class: "hbar" + (on ? " on" : ""), title: `${ylab(y)}: ${counts[i]} linhas${fontes ? " (" + fontes + ")" : ""}. Clique para ver só este ano.`, "aria-label": `${ylab(y)}, ${counts[i]} linhas` },
+        el("span", { class: "hb-n", text: counts[i] || "" }),
+        el("span", { class: "hb-track" }, el("span", { class: "hb-bar", style: `height:${Math.round((counts[i] / max) * 100)}%` })),
+        el("span", { class: "hb-y", text: String(y) }));
+      b.addEventListener("click", () => { CS.from = CS.to = y; renderCon(); });
+      hist.append(b);
+    });
+  }
+
+  /* active filters */
+  function renderActive() {
+    const box = $("#active-con");
+    box.innerHTML = "";
+    const items = [];
+    if (CS.q) items.push([`busca: “${$("#q-con").value.trim()}”`, () => { $("#q-con").value = ""; CS.q = ""; }]);
+    if (CS.from !== Y0 || CS.to !== Y1) items.push([CS.from === CS.to ? `publicada em ${ylab(CS.from)}` : `publicada entre ${CS.from} e ${CS.to}`, () => { CS.from = Y0; CS.to = Y1; }]);
+    for (const g of CG) for (const [v, st] of CS.f[g.key]) items.push([(st === "out" ? "exceto " : "") + v, () => CS.f[g.key].delete(v), st]);
+    if (CS.all && CS.f.S.size > 1) items.push(["santos: todos os incluídos na mesma linha", () => { CS.all = false; }]);
+    box.hidden = !items.length;
+    if (!items.length) return;
+    box.append(el("span", { class: "label", text: "Filtros ativos" }));
+    for (const [t, fn, st] of items) {
+      const b = el("button", { type: "button", class: "pill" + (st === "out" ? " out" : ""), title: "Remover este filtro" }, t, el("span", { "aria-hidden": "true", text: " ×" }));
+      b.addEventListener("click", () => { fn(); renderCon(); });
+      box.append(b);
+    }
+  }
+
+  /* views */
+  const SORTS = { d: r => norm(r.d), s: r => norm(r.S[0] || "~"), l: r => norm(r.e + " " + r.l), a: r => r.a, o: r => (r.o ? D.canon.indexOf(r.o) : 99) };
+  function viewList(list) {
+    const [k, dir] = CS.sort;
+    const rows = list.slice().sort((x, y) => {
+      const a = SORTS[k](x), b = SORTS[k](y);
+      return (a < b ? -1 : a > b ? 1 : 0) * dir || x.a - y.a || x.i - y.i;
+    });
+    const cols = [["d", "Nome na fonte"], ["s", "Santo(s)"], ["l", "Lugar"], [null, "Tradição"], ["a", "Fonte"]];
+    const thead = el("thead", null, el("tr", null, ...cols.map(([key, label]) => {
+      if (!key) return el("th", { scope: "col", text: label });
+      const cur = CS.sort[0] === key;
+      const b = el("button", { type: "button", class: "sortbtn", title: "Ordenar por esta coluna" }, label, el("span", { class: "mono", text: cur ? (CS.sort[1] > 0 ? " ↑" : " ↓") : "" }));
+      b.addEventListener("click", () => { CS.sort = [key, cur ? -CS.sort[1] : 1]; renderCon(); });
+      return el("th", { scope: "col", "aria-sort": cur ? (CS.sort[1] > 0 ? "ascending" : "descending") : "none" }, b);
+    })));
+    const tb = el("tbody");
+    for (const r of rows) {
+      const nameTd = el("td", null, el("span", { text: r.d }),
+        el("span", { class: "sub", text: (r.o ? "→ " + r.o : "sem orixá padronizado") + " · " + r.c.join(", ") }));
+      const extra = [r.f ? "Festa: " + r.f + "." : "", r.q, r.n ? r.n + "." : ""].filter(Boolean).join(" ");
+      if (extra) nameTd.append(el("details", { class: "more-d" }, el("summary", { text: "outros dados" }), el("p", { text: extra })));
+      const sTd = el("td");
+      if (r.s) {
+        sTd.append(el("span", { text: r.s }));
+        const tags = el("span", { class: "stags" });
+        if (r.S.length === 1 && norm(r.S[0]) === norm(r.s)) tags.hidden = true;
+        r.S.forEach(x => {
+          const b = el("button", { type: "button", class: "stag", title: "Incluir " + x + " nos filtros", text: x });
+          b.addEventListener("click", () => { CS.f.S.set(x, "in"); renderCon(); });
+          tags.append(b);
+        });
+        sTd.append(tags);
+      } else sTd.append(el("span", { class: "sub", text: "Sem santo nesta tabela" }));
+      tb.append(el("tr", null, nameTd, sTd,
+        el("td", null, el("span", { text: r.l === "Não indicado" ? "Lugar não indicado" : r.l }), el("span", { class: "sub", text: r.rg === "Brasil, lugar não indicado" ? "Brasil" : r.rg })),
+        el("td", { text: r.r.join(", ") }),
+        el("td", null, el("a", { href: "#" + r.t, text: r.fo }), el("span", { class: "sub mono", text: tcode(r.t) + " · " + BASE[r.b] }), (r.pe && r.pe.length) ? el("span", { class: "sub", text: "registrado por " + r.pe.join(", ") }) : null)));
+    }
+    return el("div", { class: "scroller" }, el("table", { class: "data con" }, thead, tb));
+  }
+
+  const decada = r => "anos " + Math.floor(r.a / 10) * 10;
+  const DIMS = {
+    e: ["Estado ou país", r => [r.e === "Não indicado" ? "Brasil, sem lugar" : r.e], [...ESTADOS, "Brasil, sem lugar", "Cuba", "Haiti"]],
+    pe: ["Pesquisador citado", r => r.pe || [], PESQ],
+    rg: ["Região", r => [r.rg], REGIOES],
+    r: ["Tradição", r => r.r, uniq(R.flatMap(r => r.r)).sort(sortPt)],
+    fo: ["Fonte", r => [r.fo], FONTES],
+    dec: ["Década de publicação", r => [decada(r)], uniq(R.map(decada)).sort()]
+  };
+  function applyCell(row, dim, col) {
+    for (const g of CG) CS.f[g.key].clear();
+    CS.f.o.set(row, "in");
+    if (dim === "e") {
+      if (ESTADOS.includes(col)) CS.f.e.set(col, "in");
+      else CS.f.rg.set(col === "Cuba" ? "Cuba" : col === "Haiti" ? "Haiti" : "Brasil, lugar não indicado", "in");
+    } else if (dim === "dec") {
+      const d0 = +col.slice(5); const inside = YEARS.filter(y => y >= d0 && y < d0 + 10);
+      CS.from = inside[0]; CS.to = inside[inside.length - 1];
+    } else CS.f[dim].set(col, "in");
+    setView("lista");
+  }
+  function viewMatrix(list) {
+    const [, get, opts] = DIMS[CS.dim];
+    const withS = list.filter(r => r.S.length);
+    const cols = opts.filter(o => withS.some(r => get(r).includes(o)));
+    const rowsU = [...D.canon, OUTRA].filter(o => withS.some(r => (r.o || OUTRA) === o));
+    const sel = el("select", { id: "dim-con", "aria-label": "Colunas da matriz" }, ...Object.entries(DIMS).map(([k, [label]]) => el("option", { value: k, text: label })));
+    sel.value = CS.dim;
+    sel.addEventListener("change", () => { CS.dim = sel.value; renderCon(); });
+    const wrap = el("div", null,
+      el("div", { class: "dimrow" }, el("label", { class: "label", for: "dim-con", text: "Colunas" }), sel,
+        el("span", { class: "hint", text: "Linhas: orixá padronizado. Em cada célula, os santos desse orixá naquela coluna; o número indica em quantas linhas o santo aparece. Clique numa célula para ver as linhas." })));
+    if (!withS.length) { wrap.append(el("p", { class: "empty", text: "Nenhuma linha com santo neste recorte." })); return wrap; }
+    const thead = el("thead", null, el("tr", null, el("th", { scope: "col", text: "Orixá" }), ...cols.map(c => el("th", { scope: "col", text: c }))));
+    const tb = el("tbody");
+    for (const row of rowsU) {
+      const tr = el("tr", null, el("td", { text: row }));
+      for (const col of cols) {
+        const cell = withS.filter(r => (r.o || OUTRA) === row && get(r).includes(col));
+        if (!cell.length) { tr.append(el("td", { class: "empty-c", text: "·" })); continue; }
+        const cnt = new Map();
+        cell.forEach(r => r.S.forEach(x => cnt.set(x, (cnt.get(x) || 0) + 1)));
+        const arr = [...cnt.entries()].sort((a, b) => b[1] - a[1] || sortPt(a[0], b[0]));
+        const top = arr[0][1];
+        const btn = el("button", { type: "button", class: "cellbtn", title: `${row}, ${col}: ${cell.length} linhas de ${uniq(cell.map(r => r.fo)).join("; ")}` },
+          ...arr.map(([x, n]) => el("span", { class: n === top && arr.length > 1 && top > 1 ? "top" : "" }, x, n > 1 ? el("sup", { text: " " + n }) : null)));
+        btn.addEventListener("click", () => applyCell(row, CS.dim, col));
+        tr.append(el("td", null, btn));
+      }
+      tb.append(tr);
+    }
+    wrap.append(el("div", { class: "scroller" }, el("table", { class: "data matrix" }, thead, tb)));
+    return wrap;
+  }
+  function viewSaints(list) {
+    const m = new Map();
+    for (const r of list) for (const x of r.S) {
+      if (!m.has(x)) m.set(x, { n: 0, o: new Map(), l: new Set(), f: new Set() });
+      const v = m.get(x);
+      v.n++;
+      const ok = r.o || r.d;
+      v.o.set(ok, (v.o.get(ok) || 0) + 1);
+      v.l.add(r.e === "Não indicado" ? "sem lugar" : r.e);
+      v.f.add(r.fo);
+    }
+    const arr = [...m.entries()].sort((a, b) => b[1].n - a[1].n || sortPt(a[0], b[0]));
+    if (!arr.length) return el("p", { class: "empty", text: "Nenhuma linha com santo neste recorte." });
+    const max = arr[0][1].n;
+    const thead = el("thead", null, el("tr", null, ...["Santo", "Figura", "Linhas", "Orixás ou divindades", "Lugares", "Fontes"].map(c => el("th", { scope: "col", text: c }))));
+    const tb = el("tbody");
+    for (const [x, v] of arr) {
+      const b = el("button", { type: "button", class: "cellbtn", title: "Ver as linhas com " + x }, el("span", { class: "top", text: x }));
+      b.addEventListener("click", () => { CS.f.S.set(x, "in"); setView("lista"); });
+      const os = [...v.o.entries()].sort((a, b) => b[1] - a[1] || sortPt(a[0], b[0])).map(([o, n]) => o + (n > 1 ? " (" + n + ")" : "")).join(", ");
+      tb.append(el("tr", null, el("td", null, b), el("td", { text: D.santos[x] }),
+        el("td", null, el("span", { class: "rank" }, el("span", { class: "mono", text: v.n }), el("i", { style: `width:${Math.round((v.n / max) * 100)}%` }))),
+        el("td", { text: os }), el("td", { text: [...v.l].join(", ") }), el("td", { text: v.f.size })));
+    }
+    return el("div", { class: "scroller" }, el("table", { class: "data con" }, thead, tb));
+  }
+
+  function setView(v) {
+    CS.view = v;
+    try { localStorage.setItem("quadros-vista", v); } catch (e) {}
+    renderCon();
+  }
+  document.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
+
+  function renderCon() {
+    const list = R.filter(r => cMatch(r));
+    lastList = list;
+    const sq = norm(($("#saint-q") || {}).value || "");
+    for (const g of CG) {
+      const pool = R.filter(r => cMatch(r, g.key));
+      chipEls[g.key].forEach((b, idx) => {
+        const v = b.dataset.v, st = CS.f[g.key].get(v);
+        const n = pool.filter(r => g.get(r).includes(v)).length;
+        b.querySelector(".n").textContent = n;
+        b.setAttribute("aria-pressed", st === "in" ? "true" : "false");
+        b.dataset.state = st || "";
+        b.title = st === "in" ? "Incluído. Clique para excluir." : st === "out" ? "Excluído. Clique para desfazer." : "Clique para incluir.";
+        b.disabled = n === 0 && !st;
+        if (g.saints) b.hidden = !st && (sq ? !norm(v).includes(sq) : !CS.showAllSaints && idx >= 18);
+      });
+    }
+    $("#saint-mode").textContent = CS.all ? "Exigir todos os santos incluídos na mesma linha (ativo)" : "Basta um dos santos incluídos";
+    $("#saint-mode").title = "Alternar entre “qualquer um” e “todos” para os santos incluídos";
+    $("#saint-more").textContent = CS.showAllSaints ? "Mostrar só os mais frequentes" : `Mostrar todos os ${SANTOS.length} santos`;
+    yf.value = CS.from; yt.value = CS.to;
+    renderHist();
+    renderActive();
+    document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === CS.view)));
+    const nf = uniq(list.map(r => r.fo)).length, no = uniq(list.filter(r => r.o).map(r => r.o)).length, ns = uniq(list.flatMap(r => r.S)).length;
+    const cc = $("#count-con");
+    cc.className = "";
+    cc.textContent = `${list.length} de ${R.length} linhas · ${nf} ${nf === 1 ? "fonte" : "fontes"} · ${no} ${no === 1 ? "orixá" : "orixás"} · ${ns} ${ns === 1 ? "santo" : "santos"}`;
+    const out = $("#out-con");
+    out.innerHTML = "";
+    if (!list.length) { out.append(el("p", { class: "empty", text: "Nenhuma linha com esses critérios. Tire um filtro ou amplie o período." })); return; }
+    out.append(CS.view === "matriz" ? viewMatrix(list) : CS.view === "santos" ? viewSaints(list) : viewList(list));
+  }
+
+  $("#q-con").addEventListener("input", () => { CS.q = norm($("#q-con").value.trim()); renderCon(); });
+  $("#clear-con").addEventListener("click", () => {
+    for (const g of CG) CS.f[g.key].clear();
+    CS.from = Y0; CS.to = Y1; CS.q = ""; CS.all = false; $("#q-con").value = "";
+    const sq = $("#saint-q"); if (sq) sq.value = "";
+    renderCon();
+  });
+  $("#copy-con").addEventListener("click", async e => {
+    const btn = e.currentTarget;
+    const head = ["Nome na fonte", "Orixá padronizado", "Tipo", "Santo(s) na fonte", "Santos padronizados", "Lugar", "Estado ou país", "Tradição", "Fonte", "Ano", "Tabela", "Base", "Festa", "Outros dados", "Pesquisador citado"];
+    const clean = x => String(x == null ? "" : x).replace(/[\t\n\r]+/g, " ");
+    const tsv = [head.join("\t"), ...lastList.map(r => [r.d, r.o, r.c.join(", "), r.s, r.S.join("; "), r.l, r.e, r.r.join(", "), r.fo, r.a, tcode(r.t), BASE[r.b], r.f, r.q, (r.pe || []).join("; ")].map(clean).join("\t"))].join("\n");
+    try {
+      await navigator.clipboard.writeText(tsv);
+      btn.textContent = `Copiado (${lastList.length} linhas): cole no Excel`;
+    } catch (err) {
+      const ta = el("textarea", { rows: 6, style: "width:100%;font-family:var(--mono);font-size:0.75rem", "aria-label": "Resultado em texto separado por tabulações" });
+      ta.value = tsv;
+      $("#out-con").prepend(ta);
+      ta.select();
+      btn.textContent = "Texto selecionado abaixo: copie com Ctrl+C";
+    }
+    setTimeout(() => { btn.textContent = "Copiar resultado"; }, 2500);
+  });
+
+  /* ---------------- timeline ---------------- */
+  const TL = [
+    ["1896–1900", "Nina Rodrigues publica os estudos reunidos em _O animismo fetichista dos negros baianos_, com as primeiras equivalências registradas na Bahia: Xangô e Santa Bárbara, Obatalá e o Senhor do Bonfim, Ogum e Santo Antônio.", "a16", false],
+    ["1906", "Fernando Ortiz publica _Los negros brujos_ em Madri. As correspondências cubanas aparecem em prosa.", "a08", false],
+    ["1932–1933", "Leal de Souza descreve as sete linhas da Umbanda no _Diário de Notícias_, cada uma com orixá, santo e cor.", "m04", false],
+    ["1936", "Frei Thomás Kockmeyer, franciscano alemão, publica “Candomblé” na revista _Santo Antônio_. Segundo Bastide, o artigo traz um quadro baiano que distingue formas jovens e velhas de cada deus; Valente o usa como fonte.", "p04", false],
+    ["1937", "Segundo Congresso Afro-Brasileiro, em Salvador, em janeiro. Herskovits apresenta o texto sobre deuses africanos e santos católicos, que sai no mesmo ano na _American Anthropologist_. Segundo a literatura secundária, traz um quadro para Brasil, Cuba e Haiti.", "i01", false],
+    ["1940", "Segunda edição de _O negro brasileiro_, de Arthur Ramos, com o “Quadro do syncretismo afro-catholico no Brasil” (pp. 165–168): para cada santo, as divindades africanas, o lugar e o pesquisador que registrou a equivalência. No mesmo ano sai a versão portuguesa do texto de Herskovits.", "a14", true],
+    ["1948", "Bastide leva o quadro para a comparação continental em “Dans les Amériques noires: Afrique ou Europe?”, nos _Annales_, com Trinidad, Cuba e Haiti.", "i07", false],
+    ["1951", "Tancredo da Silva Pinto e Byron Torres de Freitas publicam _Doutrina e ritual de Umbanda_.", "m07", false],
+    ["1955", "Waldemar Valente publica _Sincretismo religioso afro-brasileiro_, com um quadro sinótico em três partes: Pernambuco, Brasil e América (Brasil, Cuba e Haiti).", "a15", true],
+    ["1956", "Matta e Silva publica _Umbanda de todos nós_.", "m01", false],
+    ["1957", "Terceira edição de _As mirongas de Umbanda_, de Tancredo: orixá e santo no Rio e na Bahia, mais as equivalências entre nagô, gêge e congo. No mesmo ano, Verger defende a tese que viria a ser _Notas sobre o culto aos orixás e voduns_.", "m05", true],
+    ["1960", "Bastide publica _Les religions africaines au Brésil_ (edição brasileira de 1971), com um quadro de correspondências em cinco regiões. O próprio Bastide avisa que elas “nascem e morrem conforme as épocas”.", "a01", false],
+    ["1967", "B. C. Hedrick, nos Estados Unidos, compila uma lista a partir de Ramos, Herskovits e Nina Rodrigues.", "i06", true],
+    ["1979", "Roberto Nodal publica uma tabela que compara Cuba e Brasil.", "p01", true],
+    ["1983", "Depois da II Conferência Mundial da Tradição dos Orixás e Cultura, em Salvador, ialorixás de cinco terreiros baianos, entre elas Mãe Stella de Oxóssi e Mãe Menininha do Gantois, assinam um manifesto contra o sincretismo. As fontes consultadas divergem sobre o jornal que o publicou primeiro (_Jornal da Bahia_ ou _A Tarde_).", null, false],
+    ["1994", "Vagner Gonçalves da Silva publica _Candomblé e umbanda_, livro de divulgação com um quadro de correspondências.", "a18", false],
+    ["1995", "Sérgio Ferretti publica _Repensando o sincretismo_ e classifica a relação entre orixás e santos como paralelismo.", "a17", false],
+    ["1997", "Reginaldo Prandi publica _Herdeiras do Axé_, com a tabela que dá santo, vodum jeje e inquice banto para cada orixá.", "a12", true],
+    ["2002", "Ari Pedro Oro publica as tabelas do Batuque, da Umbanda e da Linha Cruzada no Rio Grande do Sul.", "a10", true],
+    ["2004", "Inga Scharf da Silva publica em alemão um estudo sobre a Umbanda em São Paulo, com a lista de correspondências usada no terreiro estudado.", "i05", true],
+    ["2005", "Prandi publica o quadro dos voduns de um terreiro de Tambor-de-Mina em São Paulo.", "a13", true],
+    ["2016", "Thais Silva Martins reproduz parte do quadro de Bastide.", "a11", true],
+    ["2018", "Tito Lívio Cruz Romão lê o sincretismo como tradução cultural.", "p02", true],
+    ["2022", "Héctor E. López Sierra reproduz uma tabela cubana de oito orichas.", "p03", true]
+  ];
+  const tl = $("#timeline");
+  for (const [y, txt, id, lido] of TL) {
+    tl.append(el("li", { class: lido ? "lido" : "" }, el("span", { class: "yr", text: y }),
+      el("div", { class: "ev" }, el("p", { html: esc(txt).replace(/_(.+?)_/g, "<i>$1</i>") }),
+        el("small", null, lido ? "Lido nesta pesquisa" : "Informação de segunda mão", id ? " · " : "", id ? el("a", { href: "#" + id, text: "ficha " + bibCodes[id] }) : null))));
+  }
+
+  /* ---------------- glossary ---------------- */
+  const G = [
+    ["Divindades e entidades", [
+      ["Orixá", "Divindade de origem iorubá. No Brasil é cultuada no Candomblé de nação ketu, no Batuque gaúcho e no Xangô de Pernambuco, e reinterpretada na Umbanda."],
+      ["Vodum (vodun)", "Divindade de origem fon e ewe, do antigo Daomé, atual Benin. Cultuada nas casas jeje da Bahia e no Tambor-de-Mina, onde se organiza em famílias como Dambirá, Davice e Queviossô."],
+      ["Inquice (nkisi)", "Divindade de origem banto, da região do Congo e de Angola, cultuada no Candomblé de nação angola. Tancredo (1957) e Prandi dão inquices correspondentes aos orixás, como Zâmbi para Olorum e Dandalunda para Iemanjá."],
+      ["Oricha", "Forma corrente em Cuba e no espanhol para orixá. Divindade da Regla de Ocha."],
+      ["Lwa", "Espírito do Vodu haitiano. Entra neste levantamento só pela comparação de Herskovits entre Brasil, Cuba e Haiti."],
+      ["Entidade", "Na Umbanda, espírito que se manifesta nos médiuns: caboclos, pretos-velhos, crianças, exus, pombagiras. Não é orixá, mas cada entidade trabalha na linha de um orixá. Oro (2002) dá santos também para entidades."],
+      ["Qualidade", "Forma particular de um orixá. Oxalufã (Oxalá velho) e Oxaguiã (Oxalá jovem) são qualidades de Oxalá. Em Cuba se fala em caminos. Algumas tabelas dão santos diferentes para cada qualidade, como faz Oro para Xangô e Xapanã jovens e velhos."],
+      ["Bará", "Nome dado a Exu no Batuque gaúcho."],
+      ["Xapanã", "No Batuque, nome do orixá das doenças, equivalente a Omolu e Obaluaiê. Na casa de Mina estudada por Prandi (2005), Xapanã é um vodum nagô da família Dambirá."]
+    ]],
+    ["Nações", [
+      ["Nação", "Categoria nativa que identifica a tradição ritual de uma casa: ketu, jeje, angola e outras. Remete a origens africanas, mas se define pelo rito, pela língua litúrgica e pela linhagem de iniciação."],
+      ["Ketu, nagô", "Nação de matriz iorubá. Nagô era o nome dado aos iorubás no Brasil; em Cuba eles eram chamados lucumí."],
+      ["Jeje", "Nação de matriz fon e ewe, que cultua voduns."],
+      ["Angola, congo", "Nações de matriz banto, que cultuam inquices."],
+      ["Nações do Batuque", "Oyó, a mais antiga, Jeje, Ijexá, Cabinda e Nagô, segundo Oro (2002), que dá a Ijexá como predominante. O ketu só chegou ao Rio Grande do Sul recentemente, pelo Candomblé."],
+      ["Omolocô", "Vertente associada a Tancredo da Silva Pinto no Rio de Janeiro, de base banto, entre a Umbanda e o Candomblé."]
+    ]],
+    ["Religiões", [
+      ["Candomblé", "Religião afro-brasileira de culto aos orixás, voduns e inquices, organizada em terreiros e nações. A Bahia é seu centro histórico."],
+      ["Umbanda", "Religião formada no Rio de Janeiro nas primeiras décadas do século XX, que junta elementos afro-brasileiros, do espiritismo kardecista e do catolicismo. Organiza o culto em linhas."],
+      ["Batuque", "Culto aos doze orixás no Rio Grande do Sul, dividido em lados ou nações. Oro, apoiado em Mello, dá notícias dele em Pelotas e Rio Grande desde o início do século XIX."],
+      ["Linha Cruzada", "Modalidade gaúcha surgida a partir dos anos 1960 que reúne no mesmo templo orixás do Batuque, entidades da Umbanda, exus e pombagiras. Segundo Oro, cerca de 80% dos terreiros do estado celebravam rituais de Linha Cruzada em 2002."],
+      ["Tambor-de-Mina", "Religião afro-brasileira do Maranhão, de culto aos voduns. A Casa das Minas, em São Luís, é a casa matriz jeje."],
+      ["Xangô", "Nome dado em Pernambuco e Alagoas às casas de culto aos orixás. Também é o nome do orixá do trovão e da justiça."],
+      ["Regla de Ocha", "Religião afro-cubana de culto aos orichas, também chamada santería. O nome santería vem da identificação com os santos e é recusado por muitos praticantes."],
+      ["Macumba", "Nome dado no Rio de Janeiro, na primeira metade do século XX, aos cultos afro-brasileiros locais. Hoje é usado muitas vezes como termo pejorativo."]
+    ]],
+    ["Conceitos", [
+      ["Sincretismo", "Combinação de elementos de religiões diferentes. O termo foi difundido nos estudos afro-brasileiros por Arthur Ramos. Seu uso é discutido: há pesquisadores que o evitam e lideranças religiosas que recusam sua aplicação ao Candomblé."],
+      ["Quadro de correspondência", "Tabela que associa cada divindade africana a um ou mais santos católicos. Aparece em estudos acadêmicos a partir da década de 1930 e se espalhou por manuais e sites. Aqui, cada quadro é tratado como registro de um lugar, de um momento e de certos informantes."],
+      ["Paralelismo", "Na tipologia de Sérgio Ferretti (1995), relação em que orixá e santo correm lado a lado sem se fundir. Os outros níveis são separação, mistura e convergência."],
+      ["Advocação", "Título sob o qual se venera Nossa Senhora ou um santo: da Conceição, dos Navegantes, das Candeias. Tabelas diferentes dão a Iemanjá e a Oxum advocações diferentes de Maria."],
+      ["Cabildo", "Em Cuba, associação de africanos de uma mesma nação, ligada a um santo padroeiro. Parecida em parte com as irmandades negras do Brasil."],
+      ["Aculturação", "Conceito de Melville Herskovits para o contato entre culturas. Na leitura dele, o santo serviria de forma católica para um conteúdo africano. Autores posteriores criticaram o modelo."],
+      ["Reafricanização", "Movimento de lideranças e terreiros que procura afastar o culto dos elementos católicos e aproximá-lo das práticas africanas. O manifesto de ialorixás baianas de 1983 contra o sincretismo é um marco citado com frequência."],
+      ["Linha", "Na Umbanda, agrupamento de entidades sob um orixá. Leal de Souza descreve sete linhas em 1932 e 1933."],
+      ["Terreiro", "Espaço de culto e comunidade religiosa de uma casa de Candomblé, Umbanda, Batuque ou Mina."],
+      ["Ialorixá, babalorixá", "Mãe e pai de santo, chefes de um terreiro."],
+      ["Assentamento", "Conjunto de objetos consagrados em que uma divindade é fixada no terreiro. Prandi fala em voduns assentados."]
+    ]]
+  ];
+  function renderGloss() {
+    const q = norm($("#q-ter").value.trim());
+    const box = $("#gloss"); box.innerHTML = "";
+    let total = 0;
+    for (const [grp, terms] of G) {
+      const hits = terms.filter(([t, d]) => !q || norm(t + " " + d).includes(q));
+      if (!hits.length) continue;
+      total += hits.length;
+      const dl = el("dl");
+      for (const [t, d] of hits) dl.append(el("div", { class: "term" }, el("dt", { text: t }), el("dd", { text: d })));
+      box.append(el("section", null, el("h2", { text: grp }), dl));
+    }
+    if (!total) box.append(el("p", { class: "empty", text: "Nenhum termo encontrado." }));
+  }
+  $("#q-ter").addEventListener("input", renderGloss);
+
+  /* ---------------- routing ---------------- */
+  const PAGES = ["inicio", "bibliografia", "tabelas", "consulta", "comparar", "cronologia", "metodologia", "terminologia"];
+  function route() {
+    const h = decodeURIComponent(location.hash.slice(1)) || "inicio";
+    let page = PAGES.includes(h) ? h : null, focusEntry = null;
+    if (!page && tabById[h]) { page = "tabela"; showTable(h); }
+    else if (!page && byId[h]) { page = "bibliografia"; focusEntry = h; }
+    else if (!page) page = "inicio";
+    document.querySelectorAll(".page").forEach(s => (s.hidden = s.dataset.page !== page));
+    const navKey = page === "tabela" ? "tabelas" : page;
+    document.querySelectorAll("[data-nav]").forEach(a => {
+      if (a.dataset.nav === navKey) {
+        a.setAttribute("aria-current", "page");
+        const nav = a.parentElement;
+        if (nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, nav.scrollLeft + a.getBoundingClientRect().left - nav.getBoundingClientRect().left - 12);
+      } else a.removeAttribute("aria-current");
+    });
+    if (page === "bibliografia" && focusEntry) {
+      open.add(focusEntry);
+      if (!bibMatches(byId[focusEntry])) { fb.clear(); $("#q-bib").value = ""; }
+      renderBib();
+      const n = document.getElementById(focusEntry);
+      if (n) requestAnimationFrame(() => n.scrollIntoView({ block: "start" }));
+    } else {
+      window.scrollTo(0, 0);
+    }
+    const t = { inicio: "Quadros de Correspondência Orixá–Santo", tabela: (currentTable ? tcode(currentTable.id) + " " + currentTable.titulo : "Tabela") };
+    document.title = t[page] || (page[0].toUpperCase() + page.slice(1) + " · Quadros de Correspondência");
+  }
+
+  if (window.matchMedia("(max-width: 860px)").matches) { $("#filters-bib").open = false; $("#filters-tab").open = false; $("#filters-con").open = false; }
+  renderBib(); renderTabs(); renderCompare(); renderGloss(); renderCon();
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+
+</body></html>
